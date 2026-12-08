@@ -1,0 +1,214 @@
+[
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_lime.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_lime.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_lime_round.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_lime_round.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/xml_provider_paths.xml.flat",
+        "source": "com.opennotes.app-main-89:/xml/provider_paths.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_teal.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_teal.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_deep_orange_round.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_deep_orange_round.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_yellow_round.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_yellow_round.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_green_round.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_green_round.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_grey.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_grey.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_red_round.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_red_round.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/xml_add_note_widget_info.xml.flat",
+        "source": "com.opennotes.app-main-89:/xml/add_note_widget_info.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_grey_round.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_grey_round.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_black.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_black.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/xml__generated_res_locale_config.xml.flat",
+        "source": "com.opennotes.app-playStore-82:/xml/_generated_res_locale_config.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/xml_notes_widget_info.xml.flat",
+        "source": "com.opennotes.app-main-89:/xml/notes_widget_info.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_amber_round.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_amber_round.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/xml_data_extraction_rules.xml.flat",
+        "source": "com.opennotes.app-main-89:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_indigo.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_indigo.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_deep_purple.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_deep_purple.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/drawable_github.xml.flat",
+        "source": "com.opennotes.app-main-89:/drawable/github.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_blue_grey.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_blue_grey.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_light_green_round.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_light_green_round.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_light_blue_round.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_light_blue_round.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_black_round.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_black_round.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_brown.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_brown.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_orange_round.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_orange_round.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/drawable_ic_launcher_monochrome.xml.flat",
+        "source": "com.opennotes.app-main-89:/drawable/ic_launcher_monochrome.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_indigo_round.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_indigo_round.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_cyan_round.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_cyan_round.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_blue.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_blue.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/layout_widget_preview.xml.flat",
+        "source": "com.opennotes.app-main-89:/layout/widget_preview.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/layout_add_note_widget_preview.xml.flat",
+        "source": "com.opennotes.app-main-89:/layout/add_note_widget_preview.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_cyan.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_cyan.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_pink.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_pink.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/drawable_ic_logo_monochrome.xml.flat",
+        "source": "com.opennotes.app-main-89:/drawable/ic_logo_monochrome.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_deep_purple_round.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_deep_purple_round.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_orange.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_orange.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_deep_orange.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_deep_orange.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_light_green.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_light_green.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_light_blue.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_light_blue.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_amber.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_amber.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/drawable_ic_add_custom.xml.flat",
+        "source": "com.opennotes.app-main-89:/drawable/ic_add_custom.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_brown_round.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_brown_round.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_purple.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_purple.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_red.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_red.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_blue_round.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_blue_round.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_purple_round.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_purple_round.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_green.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_green.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_yellow.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_yellow.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_teal_round.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_teal_round.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_blue_grey_round.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_blue_grey_round.xml"
+    },
+    {
+        "merged": "com.opennotes.app-playStoreDebug-87:/mipmap-anydpi-v26_ic_launcher_pink_round.xml.flat",
+        "source": "com.opennotes.app-main-89:/mipmap-anydpi-v26/ic_launcher_pink_round.xml"
+    }
+]

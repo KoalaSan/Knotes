@@ -1,0 +1,1236 @@
+-- Merging decision tree log ---
+provider#androidx.core.content.FileProvider
+INJECTED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:80:9-88:20
+	android:grantUriPermissions
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:84:13-47
+	android:authorities
+		INJECTED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:82:13-64
+	android:exported
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:83:13-37
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:81:13-62
+provider#androidx.startup.InitializationProvider
+INJECTED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:114:9-123:20
+MERGED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:29:9-37:20
+MERGED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:29:9-37:20
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/801b988a6d4a5f8ed1676968eb982e9c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/801b988a6d4a5f8ed1676968eb982e9c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/2cbfed73827ade932e00d9a9c2c197bb/transformed/jetified-lifecycle-process-2.8.7/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/2cbfed73827ade932e00d9a9c2c197bb/transformed/jetified-lifecycle-process-2.8.7/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/96a839472fc79ee33c33d2e5683be4a7/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/96a839472fc79ee33c33d2e5683be4a7/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:118:13-31
+	android:authorities
+		INJECTED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:116:13-68
+	android:exported
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:117:13-37
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:115:13-67
+manifest
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:20:1-388:12
+INJECTED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:20:1-388:12
+INJECTED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:20:1-388:12
+INJECTED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:20:1-388:12
+MERGED from [androidx.glance:glance:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/ec0af0124195180a49a3287244fd2b40/transformed/jetified-glance-1.1.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.glance:glance-material3:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d5b36865d4d1862ef49213ab3158602a/transformed/jetified-glance-material3-1.1.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:17:1-61:12
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.2.1] /home/koalasa/.gradle/caches/8.13/transforms/f343706fd8a92f6dd8ad974d29b633d6/transformed/jetified-datastore-preferences-core/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-android:1.2.1] /home/koalasa/.gradle/caches/8.13/transforms/d6658e4a2875732c457a82ea5404ba40/transformed/jetified-datastore/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-preferences-android:1.2.1] /home/koalasa/.gradle/caches/8.13/transforms/b77eefd5580a3adbc9176c577e07dfc8/transformed/jetified-datastore-preferences/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-core-android:1.2.1] /home/koalasa/.gradle/caches/8.13/transforms/a0b9e0b46d5f97ac2c00b4320ff726bc/transformed/jetified-datastore-core/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.hilt:hilt-navigation-compose:1.2.0] /home/koalasa/.gradle/caches/8.13/transforms/911bfd03318ef7069397f8f793a073fc/transformed/jetified-hilt-navigation-compose-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.hilt:hilt-navigation:1.2.0] /home/koalasa/.gradle/caches/8.13/transforms/1e86e43bd0bd366e559069a8698ccf86/transformed/jetified-hilt-navigation-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-common:2.8.9] /home/koalasa/.gradle/caches/8.13/transforms/a9fde326ba060e52553b26a6e232192c/transformed/navigation-common-2.8.9/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.8.9] /home/koalasa/.gradle/caches/8.13/transforms/8f6e20b0ccb40365a520cc6d81941077/transformed/navigation-runtime-2.8.9/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.9] /home/koalasa/.gradle/caches/8.13/transforms/0e29ddc5cc81c7ac1ebd6cd3e7ab61dc/transformed/navigation-common-ktx-2.8.9/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.9] /home/koalasa/.gradle/caches/8.13/transforms/936443848ac5814939bf4c59f65c3e2a/transformed/navigation-runtime-ktx-2.8.9/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.8.9] /home/koalasa/.gradle/caches/8.13/transforms/a4e9c1ac8c6eac00e2c7c5d0ba0b24ae/transformed/jetified-navigation-compose-2.8.9/AndroidManifest.xml:2:1-7:12
+MERGED from [com.materialkolor:material-kolor-android:2.0.0] /home/koalasa/.gradle/caches/8.13/transforms/bb8e1a34fd6a97f4c35f34a9c86c8c90/transformed/jetified-material-kolor-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-android:1.4.0-alpha02] /home/koalasa/.gradle/caches/8.13/transforms/ff04614635310d83a1ecc1cf6dd73c9d/transformed/jetified-material3-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.biometric:biometric:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/3213add6fae1622f4b9a4d5d521d089a/transformed/biometric-1.1.0/AndroidManifest.xml:17:1-29:12
+MERGED from [com.google.android.material:material:1.12.0] /home/koalasa/.gradle/caches/8.13/transforms/80ae3e48df6eb3512e2cacf6fbcdde15/transformed/material-1.12.0/AndroidManifest.xml:17:1-24:12
+MERGED from [io.coil-kt:coil-compose:2.6.0] /home/koalasa/.gradle/caches/8.13/transforms/0df764c2bf14d9960a9340b89ed6297d/transformed/jetified-coil-compose-2.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-compose-base:2.6.0] /home/koalasa/.gradle/caches/8.13/transforms/6dae181499b71091d779af38ca1618d4/transformed/jetified-coil-compose-base-2.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil:2.6.0] /home/koalasa/.gradle/caches/8.13/transforms/c34739fe5537e059ba2d5350bbb7e73f/transformed/jetified-coil-2.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-base:2.6.0] /home/koalasa/.gradle/caches/8.13/transforms/8a0748f3388235383f6d070563ed10d1/transformed/jetified-coil-base-2.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] /home/koalasa/.gradle/caches/8.13/transforms/6836ee6332afb36f1238b32862377ebf/transformed/jetified-appcompat-resources-1.7.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /home/koalasa/.gradle/caches/8.13/transforms/17c87f82ee6db9a7ef3ee4a4108bfab3/transformed/constraintlayout-2.0.1/AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat:1.7.1] /home/koalasa/.gradle/caches/8.13/transforms/e2192d27303e32c6217daa91f695d0e5/transformed/appcompat-1.7.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.hilt:hilt-work:1.2.0] /home/koalasa/.gradle/caches/8.13/transforms/3a377665f5765fa748df3943ed2a8d1c/transformed/jetified-hilt-work-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.dagger:hilt-android:2.56] /home/koalasa/.gradle/caches/8.13/transforms/b013a6769d47178ec22690e161dad7fd/transformed/jetified-hilt-android-2.56/AndroidManifest.xml:16:1-19:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/aa5552b813e472f34bbb9b9144d45a47/transformed/jetified-viewpager2-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.5.4] /home/koalasa/.gradle/caches/8.13/transforms/d1958c85256fb5e0a26797cd679ce4a3/transformed/fragment-1.5.4/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.10.1] /home/koalasa/.gradle/caches/8.13/transforms/bc120e1a7783f68797a1c93689480fc3/transformed/jetified-activity-1.10.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.work:work-runtime-ktx:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/1b6d50eb4ffe636309709b75c5dd2c86/transformed/work-runtime-ktx-2.9.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:17:1-145:12
+MERGED from [androidx.transition:transition:1.5.0] /home/koalasa/.gradle/caches/8.13/transforms/1bda0ec34002d230a0bf393f4aa36b0b/transformed/transition-1.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/66a739f344a9a66824356c094ceaee09/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/c0077d2fed8553ef7b1477bbfa210020/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/b42d595534b9f4ae734c185727926c07/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/c983b3a1d224bdc75cf8936c360ccdbc/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.graphics:graphics-shapes-android:1.0.1] /home/koalasa/.gradle/caches/8.13/transforms/c4a15232bf6309d823fbdc61414d4a87/transformed/jetified-graphics-shapes-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-ktx:1.16.0] /home/koalasa/.gradle/caches/8.13/transforms/35286cba2705cab5aa8c81dfde7d1d5b/transformed/jetified-core-ktx-1.16.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/b270d0147ebec9da128c5798b04ea2ea/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/6778b4884ac7141d71e13ec672f91869/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/98fe8774d4f90f7c65e0d501170c128f/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/f6eb321adf5cb663f5d4057ad3aef2cf/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core-remoteviews:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/ff638c953ee93a3597a160aa731d0011/transformed/jetified-core-remoteviews-1.1.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.compose.animation:animation-core-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/9e3135344b8e1d76edf2aed43e54c33b/transformed/jetified-animation-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/4857f0799414ed11647d7e09fe0429a2/transformed/jetified-material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/0d1f6bfa390280640fc22e4e185258f8/transformed/jetified-foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/0e91aa1350c490377f5eca2c9d625ad0/transformed/jetified-animation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/1c72ed84207f9de7ece44b3cadaad53d/transformed/jetified-ui-tooling-data-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/25e84cd677636258ebfa09afaae96fa3/transformed/jetified-ui-geometry-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/8d4a5df659e584a2583201bfeedd9a3f/transformed/jetified-ui-util-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/8f3f623a2854e8d293e6c043412dc9a5/transformed/jetified-ui-text-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/98215b788c0c27f8c31fc3d4f966d41b/transformed/jetified-ui-unit-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/284b7349e7a20d7cffddfc5867211925/transformed/jetified-ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/9d83c9b556f47380e56063e17abe5bf2/transformed/jetified-ui-tooling-preview-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/c7e510eb8757de440a3e4c03e036a713/transformed/jetified-ui-tooling-release/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.material:material-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/486c7673d68ea55ecdd1fa6ca633bb44/transformed/jetified-material-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/fa91af037d25531731c2498f02f83b8a/transformed/jetified-foundation-layout-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/911290f7b2a870355e7ad75374ddaecb/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/6bff12a7efc9f88156e5cea7bb6025e0/transformed/recyclerview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/f4c9805d2f8b73b29853d7494024628d/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.autofill:autofill:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/5f4eb38169b30691424796b7546e8c26/transformed/jetified-autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/koalasa/.gradle/caches/8.13/transforms/7b5d180d6dae892dc2f71a8ae824008f/transformed/jetified-graphics-path-1.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/9824aff6806590a51398550295c43c88/transformed/jetified-emoji2-views-helper-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/801b988a6d4a5f8ed1676968eb982e9c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.core:core:1.16.0] /home/koalasa/.gradle/caches/8.13/transforms/09502f63f170e58bb02e5478159d8d13/transformed/core-1.16.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/koalasa/.gradle/caches/8.13/transforms/3bdeed695df63b1fc7847c79a5154321/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/koalasa/.gradle/caches/8.13/transforms/a53fd28d18a4270b8f9a6d8b80db8d5c/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/2cbfed73827ade932e00d9a9c2c197bb/transformed/jetified-lifecycle-process-2.8.7/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/1fe62bc9a2869f2cf29d5ee625ba239c/transformed/jetified-lifecycle-runtime-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/828687a0489e158e1b7258a7ee356724/transformed/jetified-lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/eb032c0c9520fcfd2e995feb44c75ba1/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/64c04dc27014ff220fa1e0b102916d5e/transformed/jetified-lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/76d38b60b6c8661a673a5c22906d52da/transformed/jetified-lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-service:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/28b2f56ff2c87b87975fff64f91f512b/transformed/jetified-lifecycle-service-2.8.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/ea850b0c8f0cc05c3e7b330524089a84/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/48a6c2fbd1ce849bd6f125dc2cd655be/transformed/jetified-lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/6744bf934f679a4856796b065d47f7f3/transformed/jetified-lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/697dfc426c9ee058e55487ea19cdb2f9/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/583002fbd1dcb8817c255872540dc0bf/transformed/jetified-lifecycle-runtime-ktx-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/061d716c471318a83fc99a237d60c9c1/transformed/jetified-lifecycle-viewmodel-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /home/koalasa/.gradle/caches/8.13/transforms/1607f93eab7ac370221e27804ad7d5c9/transformed/jetified-accompanist-drawablepainter-0.32.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] /home/koalasa/.gradle/caches/8.13/transforms/41ab2f26aaafb8ed6e02c8b87f82ff90/transformed/jetified-material-icons-extended-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] /home/koalasa/.gradle/caches/8.13/transforms/e5df5eed135d2e4f5efe9e255ab65774/transformed/jetified-material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/75e753f382ee60099e8011968628603d/transformed/jetified-ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.10.1] /home/koalasa/.gradle/caches/8.13/transforms/170020085c8c4168423b4175c82a8d2e/transformed/jetified-activity-ktx-1.10.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.10.1] /home/koalasa/.gradle/caches/8.13/transforms/ca88b852aa79193d9d490f18eeec4977/transformed/jetified-activity-compose-1.10.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-runtime-android:2.7.0] /home/koalasa/.gradle/caches/8.13/transforms/ecc5238fda9830aa1e3551510e6e19c0/transformed/jetified-room-runtime-release/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.7.0] /home/koalasa/.gradle/caches/8.13/transforms/d60eb5a1d9ca3cbb436fc20d43059f4a/transformed/jetified-room-ktx-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/eb3c52f85cc2c0f72107fb2796b61124/transformed/jetified-runtime-saveable-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/a4d7f1a32a23ab67795350975b8dd57d/transformed/jetified-runtime-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-splashscreen:1.0.1] /home/koalasa/.gradle/caches/8.13/transforms/8bff0bda39d809a5b4de2fc9671948ab/transformed/jetified-core-splashscreen-1.0.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/koalasa/.gradle/caches/8.13/transforms/76d209bedb5a2bd11e69f32834478874/transformed/jetified-annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/64b13e25997df38013e2af2f6645a9e9/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/dc4563efc76da9b04241edfb11822890/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/koalasa/.gradle/caches/8.13/transforms/a1614601951b79d8963d7cb0b3e00b17/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/9559aa7ac24c99b81ac0fc98487cbbc6/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/96a839472fc79ee33c33d2e5683be4a7/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] /home/koalasa/.gradle/caches/8.13/transforms/f656d4aaba49f3298d4155b2e6052052/transformed/jetified-tracing-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/42949f4f20b19ecb3f9e72ccd145cd02/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/7f7f3d0f821e62db1851d9649ac795ab/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/7585b529098b0775cc29144356ca6c95/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/283129631e364458be22e4d4ef74f6d0/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-framework-android:2.5.0] /home/koalasa/.gradle/caches/8.13/transforms/1ac8b9457183110509f51d1a3921b469/transformed/jetified-sqlite-framework-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-android:2.5.0] /home/koalasa/.gradle/caches/8.13/transforms/246b9b2b7bd6678439f041458ac75d9c/transformed/jetified-sqlite-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /home/koalasa/.gradle/caches/8.13/transforms/2608873a70b6d93cd546e83e90fcdfcf/transformed/exifinterface-1.3.7/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core-viewtree:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/c9a7740ac1e2abec7b80ee6d87b87e29/transformed/jetified-core-viewtree-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.materialkolor:material-color-utilities-android:2.0.0] /home/koalasa/.gradle/caches/8.13/transforms/96e1b3db0e304192ce3cc0b1f9384237/transformed/jetified-material-color-utilities-release/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.dagger:dagger-lint-aar:2.56] /home/koalasa/.gradle/caches/8.13/transforms/5df4b93db899d4ecb8eb30176b1712f2/transformed/jetified-dagger-lint-aar-2.56/AndroidManifest.xml:16:1-19:12
+	package
+		INJECTED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:21:5-51
+	android:versionCode
+		INJECTED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:20:11-69
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:23:5-77
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:23:22-74
+application
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:25:5-386:19
+INJECTED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:25:5-386:19
+MERGED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:22:5-59:19
+MERGED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:22:5-59:19
+MERGED from [com.google.android.material:material:1.12.0] /home/koalasa/.gradle/caches/8.13/transforms/80ae3e48df6eb3512e2cacf6fbcdde15/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] /home/koalasa/.gradle/caches/8.13/transforms/80ae3e48df6eb3512e2cacf6fbcdde15/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /home/koalasa/.gradle/caches/8.13/transforms/17c87f82ee6db9a7ef3ee4a4108bfab3/transformed/constraintlayout-2.0.1/AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /home/koalasa/.gradle/caches/8.13/transforms/17c87f82ee6db9a7ef3ee4a4108bfab3/transformed/constraintlayout-2.0.1/AndroidManifest.xml:9:5-20
+MERGED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:28:5-143:19
+MERGED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:28:5-143:19
+MERGED from [androidx.core:core-remoteviews:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/ff638c953ee93a3597a160aa731d0011/transformed/jetified-core-remoteviews-1.1.0/AndroidManifest.xml:23:5-28:19
+MERGED from [androidx.core:core-remoteviews:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/ff638c953ee93a3597a160aa731d0011/transformed/jetified-core-remoteviews-1.1.0/AndroidManifest.xml:23:5-28:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/c7e510eb8757de440a3e4c03e036a713/transformed/jetified-ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/c7e510eb8757de440a3e4c03e036a713/transformed/jetified-ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/801b988a6d4a5f8ed1676968eb982e9c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/801b988a6d4a5f8ed1676968eb982e9c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.16.0] /home/koalasa/.gradle/caches/8.13/transforms/09502f63f170e58bb02e5478159d8d13/transformed/core-1.16.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.16.0] /home/koalasa/.gradle/caches/8.13/transforms/09502f63f170e58bb02e5478159d8d13/transformed/core-1.16.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/2cbfed73827ade932e00d9a9c2c197bb/transformed/jetified-lifecycle-process-2.8.7/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/2cbfed73827ade932e00d9a9c2c197bb/transformed/jetified-lifecycle-process-2.8.7/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.room:room-runtime-android:2.7.0] /home/koalasa/.gradle/caches/8.13/transforms/ecc5238fda9830aa1e3551510e6e19c0/transformed/jetified-room-runtime-release/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime-android:2.7.0] /home/koalasa/.gradle/caches/8.13/transforms/ecc5238fda9830aa1e3551510e6e19c0/transformed/jetified-room-runtime-release/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/96a839472fc79ee33c33d2e5683be4a7/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/96a839472fc79ee33c33d2e5683be4a7/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/42949f4f20b19ecb3f9e72ccd145cd02/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/42949f4f20b19ecb3f9e72ccd145cd02/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.16.0] /home/koalasa/.gradle/caches/8.13/transforms/09502f63f170e58bb02e5478159d8d13/transformed/core-1.16.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:31:9-35
+	android:label
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:29:9-41
+	android:roundIcon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:30:9-54
+	tools:targetApi
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:33:9-29
+	android:icon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:28:9-43
+	android:allowBackup
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:27:9-36
+	android:enableOnBackInvokedCallback
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:32:9-51
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:26:9-34
+service#androidx.appcompat.app.AppLocalesMetadataHolderService
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:35:9-42:19
+	android:enabled
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:37:13-36
+	android:exported
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:38:13-37
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:36:13-82
+meta-data#autoStoreLocales
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:39:13-41:40
+	android:value
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:41:17-37
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:40:17-48
+activity#com.opennotes.notes.presentation.MainActivity
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:44:9-56:20
+	android:label
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:47:13-45
+	android:windowSoftInputMode
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:49:13-55
+	android:exported
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:46:13-36
+	android:theme
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:48:13-51
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:45:13-73
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:note+data:scheme:opennotes
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:50:13-55:29
+action#android.intent.action.VIEW
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:51:17-69
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:51:25-66
+category#android.intent.category.DEFAULT
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:52:17-76
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:52:27-73
+category#android.intent.category.BROWSABLE
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:53:17-78
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:53:27-75
+data
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:54:17-72
+	android:host
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:54:50-69
+	android:scheme
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:54:23-49
+activity-alias#com.opennotes.featureNode.presentation.MainActivityDefault
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:58:9-69:26
+	android:enabled
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:60:13-35
+	android:exported
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:61:13-36
+	android:targetActivity
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:64:13-83
+	android:roundIcon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:63:13-58
+	android:icon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:62:13-47
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:59:13-86
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+action#android.intent.action.MAIN
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+activity#com.opennotes.widget.NotesWidgetConfigActivity
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:71:9-78:20
+	android:exported
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:73:13-36
+	android:theme
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:74:13-51
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:72:13-61
+intent-filter#action:name:android.appwidget.action.APPWIDGET_CONFIGURE
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:75:13-77:29
+action#android.appwidget.action.APPWIDGET_CONFIGURE
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:76:17-87
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:76:25-84
+receiver#com.opennotes.widget.NotesWidgetReceiver
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:90:9-100:20
+	android:label
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:92:13-34
+	android:exported
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:93:13-36
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:91:13-55
+intent-filter#action:name:android.appwidget.action.APPWIDGET_UPDATE
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:94:13-96:29
+action#android.appwidget.action.APPWIDGET_UPDATE
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:95:17-84
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:95:25-81
+meta-data#android.appwidget.provider
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:97:13-99:61
+	android:resource
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:99:17-58
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:98:17-58
+receiver#com.opennotes.widget.AddNoteReceiver
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:102:9-112:20
+	android:label
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:104:13-37
+	android:exported
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:105:13-36
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:103:13-51
+activity-alias#com.opennotes.featureNode.presentation.MainActivityRed
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:127:9-138:26
+	android:enabled
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:129:13-36
+	android:exported
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:130:13-36
+	android:targetActivity
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:133:13-83
+	android:roundIcon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:132:13-62
+	android:icon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:131:13-51
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:128:13-82
+activity-alias#com.opennotes.featureNode.presentation.MainActivityPink
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:140:9-151:26
+	android:enabled
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:142:13-36
+	android:exported
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:143:13-36
+	android:targetActivity
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:146:13-83
+	android:roundIcon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:145:13-63
+	android:icon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:144:13-52
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:141:13-83
+activity-alias#com.opennotes.featureNode.presentation.MainActivityPurple
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:153:9-164:26
+	android:enabled
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:155:13-36
+	android:exported
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:156:13-36
+	android:targetActivity
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:159:13-83
+	android:roundIcon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:158:13-65
+	android:icon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:157:13-54
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:154:13-85
+activity-alias#com.opennotes.featureNode.presentation.MainActivityDeepPurple
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:166:9-177:26
+	android:enabled
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:168:13-36
+	android:exported
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:169:13-36
+	android:targetActivity
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:172:13-83
+	android:roundIcon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:171:13-70
+	android:icon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:170:13-59
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:167:13-89
+activity-alias#com.opennotes.featureNode.presentation.MainActivityIndigo
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:179:9-190:26
+	android:enabled
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:181:13-36
+	android:exported
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:182:13-36
+	android:targetActivity
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:185:13-83
+	android:roundIcon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:184:13-65
+	android:icon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:183:13-54
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:180:13-85
+activity-alias#com.opennotes.featureNode.presentation.MainActivityBlue
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:192:9-203:26
+	android:enabled
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:194:13-36
+	android:exported
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:195:13-36
+	android:targetActivity
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:198:13-83
+	android:roundIcon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:197:13-63
+	android:icon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:196:13-52
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:193:13-83
+activity-alias#com.opennotes.featureNode.presentation.MainActivityLightBlue
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:205:9-216:26
+	android:enabled
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:207:13-36
+	android:exported
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:208:13-36
+	android:targetActivity
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:211:13-83
+	android:roundIcon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:210:13-69
+	android:icon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:209:13-58
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:206:13-88
+activity-alias#com.opennotes.featureNode.presentation.MainActivityCyan
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:218:9-229:26
+	android:enabled
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:220:13-36
+	android:exported
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:221:13-36
+	android:targetActivity
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:224:13-83
+	android:roundIcon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:223:13-63
+	android:icon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:222:13-52
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:219:13-83
+activity-alias#com.opennotes.featureNode.presentation.MainActivityTeal
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:231:9-242:26
+	android:enabled
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:233:13-36
+	android:exported
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:234:13-36
+	android:targetActivity
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:237:13-83
+	android:roundIcon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:236:13-63
+	android:icon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:235:13-52
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:232:13-83
+activity-alias#com.opennotes.featureNode.presentation.MainActivityGreen
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:244:9-255:26
+	android:enabled
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:246:13-36
+	android:exported
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:247:13-36
+	android:targetActivity
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:250:13-83
+	android:roundIcon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:249:13-64
+	android:icon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:248:13-53
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:245:13-84
+activity-alias#com.opennotes.featureNode.presentation.MainActivityLightGreen
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:257:9-268:26
+	android:enabled
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:259:13-36
+	android:exported
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:260:13-36
+	android:targetActivity
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:263:13-83
+	android:roundIcon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:262:13-70
+	android:icon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:261:13-59
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:258:13-89
+activity-alias#com.opennotes.featureNode.presentation.MainActivityLime
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:270:9-281:26
+	android:enabled
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:272:13-36
+	android:exported
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:273:13-36
+	android:targetActivity
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:276:13-83
+	android:roundIcon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:275:13-63
+	android:icon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:274:13-52
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:271:13-83
+activity-alias#com.opennotes.featureNode.presentation.MainActivityYellow
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:283:9-294:26
+	android:enabled
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:285:13-36
+	android:exported
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:286:13-36
+	android:targetActivity
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:289:13-83
+	android:roundIcon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:288:13-65
+	android:icon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:287:13-54
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:284:13-85
+activity-alias#com.opennotes.featureNode.presentation.MainActivityAmber
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:296:9-307:26
+	android:enabled
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:298:13-36
+	android:exported
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:299:13-36
+	android:targetActivity
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:302:13-83
+	android:roundIcon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:301:13-64
+	android:icon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:300:13-53
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:297:13-84
+activity-alias#com.opennotes.featureNode.presentation.MainActivityOrange
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:309:9-320:26
+	android:enabled
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:311:13-36
+	android:exported
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:312:13-36
+	android:targetActivity
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:315:13-83
+	android:roundIcon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:314:13-65
+	android:icon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:313:13-54
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:310:13-85
+activity-alias#com.opennotes.featureNode.presentation.MainActivityDeepOrange
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:322:9-333:26
+	android:enabled
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:324:13-36
+	android:exported
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:325:13-36
+	android:targetActivity
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:328:13-83
+	android:roundIcon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:327:13-70
+	android:icon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:326:13-59
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:323:13-89
+activity-alias#com.opennotes.featureNode.presentation.MainActivityBrown
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:335:9-346:26
+	android:enabled
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:337:13-36
+	android:exported
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:338:13-36
+	android:targetActivity
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:341:13-83
+	android:roundIcon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:340:13-64
+	android:icon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:339:13-53
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:336:13-84
+activity-alias#com.opennotes.featureNode.presentation.MainActivityGrey
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:348:9-359:26
+	android:enabled
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:350:13-36
+	android:exported
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:351:13-36
+	android:targetActivity
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:354:13-83
+	android:roundIcon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:353:13-63
+	android:icon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:352:13-52
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:349:13-83
+activity-alias#com.opennotes.featureNode.presentation.MainActivityBlueGrey
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:361:9-372:26
+	android:enabled
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:363:13-36
+	android:exported
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:364:13-36
+	android:targetActivity
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:367:13-83
+	android:roundIcon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:366:13-68
+	android:icon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:365:13-57
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:362:13-87
+activity-alias#com.opennotes.featureNode.presentation.MainActivityBlack
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:373:9-384:26
+	android:enabled
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:375:13-36
+	android:exported
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:376:13-36
+	android:targetActivity
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:379:13-83
+	android:roundIcon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:378:13-64
+	android:icon
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:377:13-53
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:374:13-84
+meta-data#android.support.FILE_PROVIDER_PATHS
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:85:13-87:58
+	android:resource
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:87:17-55
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:86:17-67
+meta-data#androidx.work.WorkManagerInitializer
+ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:119:13-122:39
+REJECTED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:34:13-36:52
+	tools:node
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:122:17-36
+	android:value
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:121:17-49
+	android:name
+		ADDED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:120:17-68
+uses-sdk
+INJECTED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml
+INJECTED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml
+MERGED from [androidx.glance:glance:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/ec0af0124195180a49a3287244fd2b40/transformed/jetified-glance-1.1.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.glance:glance:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/ec0af0124195180a49a3287244fd2b40/transformed/jetified-glance-1.1.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.glance:glance-material3:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d5b36865d4d1862ef49213ab3158602a/transformed/jetified-glance-material3-1.1.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.glance:glance-material3:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d5b36865d4d1862ef49213ab3158602a/transformed/jetified-glance-material3-1.1.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.2.1] /home/koalasa/.gradle/caches/8.13/transforms/f343706fd8a92f6dd8ad974d29b633d6/transformed/jetified-datastore-preferences-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.2.1] /home/koalasa/.gradle/caches/8.13/transforms/f343706fd8a92f6dd8ad974d29b633d6/transformed/jetified-datastore-preferences-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-android:1.2.1] /home/koalasa/.gradle/caches/8.13/transforms/d6658e4a2875732c457a82ea5404ba40/transformed/jetified-datastore/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.2.1] /home/koalasa/.gradle/caches/8.13/transforms/d6658e4a2875732c457a82ea5404ba40/transformed/jetified-datastore/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.2.1] /home/koalasa/.gradle/caches/8.13/transforms/b77eefd5580a3adbc9176c577e07dfc8/transformed/jetified-datastore-preferences/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.2.1] /home/koalasa/.gradle/caches/8.13/transforms/b77eefd5580a3adbc9176c577e07dfc8/transformed/jetified-datastore-preferences/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.2.1] /home/koalasa/.gradle/caches/8.13/transforms/a0b9e0b46d5f97ac2c00b4320ff726bc/transformed/jetified-datastore-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.2.1] /home/koalasa/.gradle/caches/8.13/transforms/a0b9e0b46d5f97ac2c00b4320ff726bc/transformed/jetified-datastore-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation-compose:1.2.0] /home/koalasa/.gradle/caches/8.13/transforms/911bfd03318ef7069397f8f793a073fc/transformed/jetified-hilt-navigation-compose-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation-compose:1.2.0] /home/koalasa/.gradle/caches/8.13/transforms/911bfd03318ef7069397f8f793a073fc/transformed/jetified-hilt-navigation-compose-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation:1.2.0] /home/koalasa/.gradle/caches/8.13/transforms/1e86e43bd0bd366e559069a8698ccf86/transformed/jetified-hilt-navigation-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation:1.2.0] /home/koalasa/.gradle/caches/8.13/transforms/1e86e43bd0bd366e559069a8698ccf86/transformed/jetified-hilt-navigation-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.9] /home/koalasa/.gradle/caches/8.13/transforms/a9fde326ba060e52553b26a6e232192c/transformed/navigation-common-2.8.9/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.9] /home/koalasa/.gradle/caches/8.13/transforms/a9fde326ba060e52553b26a6e232192c/transformed/navigation-common-2.8.9/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.9] /home/koalasa/.gradle/caches/8.13/transforms/8f6e20b0ccb40365a520cc6d81941077/transformed/navigation-runtime-2.8.9/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.9] /home/koalasa/.gradle/caches/8.13/transforms/8f6e20b0ccb40365a520cc6d81941077/transformed/navigation-runtime-2.8.9/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.9] /home/koalasa/.gradle/caches/8.13/transforms/0e29ddc5cc81c7ac1ebd6cd3e7ab61dc/transformed/navigation-common-ktx-2.8.9/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.9] /home/koalasa/.gradle/caches/8.13/transforms/0e29ddc5cc81c7ac1ebd6cd3e7ab61dc/transformed/navigation-common-ktx-2.8.9/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.9] /home/koalasa/.gradle/caches/8.13/transforms/936443848ac5814939bf4c59f65c3e2a/transformed/navigation-runtime-ktx-2.8.9/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.9] /home/koalasa/.gradle/caches/8.13/transforms/936443848ac5814939bf4c59f65c3e2a/transformed/navigation-runtime-ktx-2.8.9/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.9] /home/koalasa/.gradle/caches/8.13/transforms/a4e9c1ac8c6eac00e2c7c5d0ba0b24ae/transformed/jetified-navigation-compose-2.8.9/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.9] /home/koalasa/.gradle/caches/8.13/transforms/a4e9c1ac8c6eac00e2c7c5d0ba0b24ae/transformed/jetified-navigation-compose-2.8.9/AndroidManifest.xml:5:5-44
+MERGED from [com.materialkolor:material-kolor-android:2.0.0] /home/koalasa/.gradle/caches/8.13/transforms/bb8e1a34fd6a97f4c35f34a9c86c8c90/transformed/jetified-material-kolor-release/AndroidManifest.xml:5:5-44
+MERGED from [com.materialkolor:material-kolor-android:2.0.0] /home/koalasa/.gradle/caches/8.13/transforms/bb8e1a34fd6a97f4c35f34a9c86c8c90/transformed/jetified-material-kolor-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-android:1.4.0-alpha02] /home/koalasa/.gradle/caches/8.13/transforms/ff04614635310d83a1ecc1cf6dd73c9d/transformed/jetified-material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.4.0-alpha02] /home/koalasa/.gradle/caches/8.13/transforms/ff04614635310d83a1ecc1cf6dd73c9d/transformed/jetified-material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.biometric:biometric:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/3213add6fae1622f4b9a4d5d521d089a/transformed/biometric-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.biometric:biometric:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/3213add6fae1622f4b9a4d5d521d089a/transformed/biometric-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.android.material:material:1.12.0] /home/koalasa/.gradle/caches/8.13/transforms/80ae3e48df6eb3512e2cacf6fbcdde15/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] /home/koalasa/.gradle/caches/8.13/transforms/80ae3e48df6eb3512e2cacf6fbcdde15/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [io.coil-kt:coil-compose:2.6.0] /home/koalasa/.gradle/caches/8.13/transforms/0df764c2bf14d9960a9340b89ed6297d/transformed/jetified-coil-compose-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose:2.6.0] /home/koalasa/.gradle/caches/8.13/transforms/0df764c2bf14d9960a9340b89ed6297d/transformed/jetified-coil-compose-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.6.0] /home/koalasa/.gradle/caches/8.13/transforms/6dae181499b71091d779af38ca1618d4/transformed/jetified-coil-compose-base-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.6.0] /home/koalasa/.gradle/caches/8.13/transforms/6dae181499b71091d779af38ca1618d4/transformed/jetified-coil-compose-base-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.6.0] /home/koalasa/.gradle/caches/8.13/transforms/c34739fe5537e059ba2d5350bbb7e73f/transformed/jetified-coil-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.6.0] /home/koalasa/.gradle/caches/8.13/transforms/c34739fe5537e059ba2d5350bbb7e73f/transformed/jetified-coil-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.6.0] /home/koalasa/.gradle/caches/8.13/transforms/8a0748f3388235383f6d070563ed10d1/transformed/jetified-coil-base-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.6.0] /home/koalasa/.gradle/caches/8.13/transforms/8a0748f3388235383f6d070563ed10d1/transformed/jetified-coil-base-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] /home/koalasa/.gradle/caches/8.13/transforms/6836ee6332afb36f1238b32862377ebf/transformed/jetified-appcompat-resources-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] /home/koalasa/.gradle/caches/8.13/transforms/6836ee6332afb36f1238b32862377ebf/transformed/jetified-appcompat-resources-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /home/koalasa/.gradle/caches/8.13/transforms/17c87f82ee6db9a7ef3ee4a4108bfab3/transformed/constraintlayout-2.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /home/koalasa/.gradle/caches/8.13/transforms/17c87f82ee6db9a7ef3ee4a4108bfab3/transformed/constraintlayout-2.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat:1.7.1] /home/koalasa/.gradle/caches/8.13/transforms/e2192d27303e32c6217daa91f695d0e5/transformed/appcompat-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.1] /home/koalasa/.gradle/caches/8.13/transforms/e2192d27303e32c6217daa91f695d0e5/transformed/appcompat-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-work:1.2.0] /home/koalasa/.gradle/caches/8.13/transforms/3a377665f5765fa748df3943ed2a8d1c/transformed/jetified-hilt-work-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.hilt:hilt-work:1.2.0] /home/koalasa/.gradle/caches/8.13/transforms/3a377665f5765fa748df3943ed2a8d1c/transformed/jetified-hilt-work-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.dagger:hilt-android:2.56] /home/koalasa/.gradle/caches/8.13/transforms/b013a6769d47178ec22690e161dad7fd/transformed/jetified-hilt-android-2.56/AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:hilt-android:2.56] /home/koalasa/.gradle/caches/8.13/transforms/b013a6769d47178ec22690e161dad7fd/transformed/jetified-hilt-android-2.56/AndroidManifest.xml:18:3-42
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/aa5552b813e472f34bbb9b9144d45a47/transformed/jetified-viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/aa5552b813e472f34bbb9b9144d45a47/transformed/jetified-viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] /home/koalasa/.gradle/caches/8.13/transforms/d1958c85256fb5e0a26797cd679ce4a3/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] /home/koalasa/.gradle/caches/8.13/transforms/d1958c85256fb5e0a26797cd679ce4a3/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.10.1] /home/koalasa/.gradle/caches/8.13/transforms/bc120e1a7783f68797a1c93689480fc3/transformed/jetified-activity-1.10.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.10.1] /home/koalasa/.gradle/caches/8.13/transforms/bc120e1a7783f68797a1c93689480fc3/transformed/jetified-activity-1.10.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime-ktx:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/1b6d50eb4ffe636309709b75c5dd2c86/transformed/work-runtime-ktx-2.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime-ktx:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/1b6d50eb4ffe636309709b75c5dd2c86/transformed/work-runtime-ktx-2.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.transition:transition:1.5.0] /home/koalasa/.gradle/caches/8.13/transforms/1bda0ec34002d230a0bf393f4aa36b0b/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] /home/koalasa/.gradle/caches/8.13/transforms/1bda0ec34002d230a0bf393f4aa36b0b/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/66a739f344a9a66824356c094ceaee09/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/66a739f344a9a66824356c094ceaee09/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/c0077d2fed8553ef7b1477bbfa210020/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/c0077d2fed8553ef7b1477bbfa210020/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/b42d595534b9f4ae734c185727926c07/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/b42d595534b9f4ae734c185727926c07/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/c983b3a1d224bdc75cf8936c360ccdbc/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/c983b3a1d224bdc75cf8936c360ccdbc/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.graphics:graphics-shapes-android:1.0.1] /home/koalasa/.gradle/caches/8.13/transforms/c4a15232bf6309d823fbdc61414d4a87/transformed/jetified-graphics-shapes-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-shapes-android:1.0.1] /home/koalasa/.gradle/caches/8.13/transforms/c4a15232bf6309d823fbdc61414d4a87/transformed/jetified-graphics-shapes-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.16.0] /home/koalasa/.gradle/caches/8.13/transforms/35286cba2705cab5aa8c81dfde7d1d5b/transformed/jetified-core-ktx-1.16.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.16.0] /home/koalasa/.gradle/caches/8.13/transforms/35286cba2705cab5aa8c81dfde7d1d5b/transformed/jetified-core-ktx-1.16.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/b270d0147ebec9da128c5798b04ea2ea/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/b270d0147ebec9da128c5798b04ea2ea/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/6778b4884ac7141d71e13ec672f91869/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/6778b4884ac7141d71e13ec672f91869/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/98fe8774d4f90f7c65e0d501170c128f/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/98fe8774d4f90f7c65e0d501170c128f/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/f6eb321adf5cb663f5d4057ad3aef2cf/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/f6eb321adf5cb663f5d4057ad3aef2cf/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core-remoteviews:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/ff638c953ee93a3597a160aa731d0011/transformed/jetified-core-remoteviews-1.1.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.core:core-remoteviews:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/ff638c953ee93a3597a160aa731d0011/transformed/jetified-core-remoteviews-1.1.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/9e3135344b8e1d76edf2aed43e54c33b/transformed/jetified-animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/9e3135344b8e1d76edf2aed43e54c33b/transformed/jetified-animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/4857f0799414ed11647d7e09fe0429a2/transformed/jetified-material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/4857f0799414ed11647d7e09fe0429a2/transformed/jetified-material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/0d1f6bfa390280640fc22e4e185258f8/transformed/jetified-foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/0d1f6bfa390280640fc22e4e185258f8/transformed/jetified-foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/0e91aa1350c490377f5eca2c9d625ad0/transformed/jetified-animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/0e91aa1350c490377f5eca2c9d625ad0/transformed/jetified-animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/1c72ed84207f9de7ece44b3cadaad53d/transformed/jetified-ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/1c72ed84207f9de7ece44b3cadaad53d/transformed/jetified-ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/25e84cd677636258ebfa09afaae96fa3/transformed/jetified-ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/25e84cd677636258ebfa09afaae96fa3/transformed/jetified-ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/8d4a5df659e584a2583201bfeedd9a3f/transformed/jetified-ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/8d4a5df659e584a2583201bfeedd9a3f/transformed/jetified-ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/8f3f623a2854e8d293e6c043412dc9a5/transformed/jetified-ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/8f3f623a2854e8d293e6c043412dc9a5/transformed/jetified-ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/98215b788c0c27f8c31fc3d4f966d41b/transformed/jetified-ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/98215b788c0c27f8c31fc3d4f966d41b/transformed/jetified-ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/284b7349e7a20d7cffddfc5867211925/transformed/jetified-ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/284b7349e7a20d7cffddfc5867211925/transformed/jetified-ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/9d83c9b556f47380e56063e17abe5bf2/transformed/jetified-ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/9d83c9b556f47380e56063e17abe5bf2/transformed/jetified-ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/c7e510eb8757de440a3e4c03e036a713/transformed/jetified-ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/c7e510eb8757de440a3e4c03e036a713/transformed/jetified-ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/486c7673d68ea55ecdd1fa6ca633bb44/transformed/jetified-material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/486c7673d68ea55ecdd1fa6ca633bb44/transformed/jetified-material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/fa91af037d25531731c2498f02f83b8a/transformed/jetified-foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/fa91af037d25531731c2498f02f83b8a/transformed/jetified-foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/911290f7b2a870355e7ad75374ddaecb/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/911290f7b2a870355e7ad75374ddaecb/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/6bff12a7efc9f88156e5cea7bb6025e0/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/6bff12a7efc9f88156e5cea7bb6025e0/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/f4c9805d2f8b73b29853d7494024628d/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/f4c9805d2f8b73b29853d7494024628d/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/5f4eb38169b30691424796b7546e8c26/transformed/jetified-autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/5f4eb38169b30691424796b7546e8c26/transformed/jetified-autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/koalasa/.gradle/caches/8.13/transforms/7b5d180d6dae892dc2f71a8ae824008f/transformed/jetified-graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/koalasa/.gradle/caches/8.13/transforms/7b5d180d6dae892dc2f71a8ae824008f/transformed/jetified-graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/9824aff6806590a51398550295c43c88/transformed/jetified-emoji2-views-helper-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/9824aff6806590a51398550295c43c88/transformed/jetified-emoji2-views-helper-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/801b988a6d4a5f8ed1676968eb982e9c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/801b988a6d4a5f8ed1676968eb982e9c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.core:core:1.16.0] /home/koalasa/.gradle/caches/8.13/transforms/09502f63f170e58bb02e5478159d8d13/transformed/core-1.16.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.16.0] /home/koalasa/.gradle/caches/8.13/transforms/09502f63f170e58bb02e5478159d8d13/transformed/core-1.16.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/koalasa/.gradle/caches/8.13/transforms/3bdeed695df63b1fc7847c79a5154321/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/koalasa/.gradle/caches/8.13/transforms/3bdeed695df63b1fc7847c79a5154321/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/koalasa/.gradle/caches/8.13/transforms/a53fd28d18a4270b8f9a6d8b80db8d5c/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/koalasa/.gradle/caches/8.13/transforms/a53fd28d18a4270b8f9a6d8b80db8d5c/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/2cbfed73827ade932e00d9a9c2c197bb/transformed/jetified-lifecycle-process-2.8.7/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/2cbfed73827ade932e00d9a9c2c197bb/transformed/jetified-lifecycle-process-2.8.7/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/1fe62bc9a2869f2cf29d5ee625ba239c/transformed/jetified-lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/1fe62bc9a2869f2cf29d5ee625ba239c/transformed/jetified-lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/828687a0489e158e1b7258a7ee356724/transformed/jetified-lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/828687a0489e158e1b7258a7ee356724/transformed/jetified-lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/eb032c0c9520fcfd2e995feb44c75ba1/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/eb032c0c9520fcfd2e995feb44c75ba1/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/64c04dc27014ff220fa1e0b102916d5e/transformed/jetified-lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/64c04dc27014ff220fa1e0b102916d5e/transformed/jetified-lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/76d38b60b6c8661a673a5c22906d52da/transformed/jetified-lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/76d38b60b6c8661a673a5c22906d52da/transformed/jetified-lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/28b2f56ff2c87b87975fff64f91f512b/transformed/jetified-lifecycle-service-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/28b2f56ff2c87b87975fff64f91f512b/transformed/jetified-lifecycle-service-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/ea850b0c8f0cc05c3e7b330524089a84/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/ea850b0c8f0cc05c3e7b330524089a84/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/48a6c2fbd1ce849bd6f125dc2cd655be/transformed/jetified-lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/48a6c2fbd1ce849bd6f125dc2cd655be/transformed/jetified-lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/6744bf934f679a4856796b065d47f7f3/transformed/jetified-lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/6744bf934f679a4856796b065d47f7f3/transformed/jetified-lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/697dfc426c9ee058e55487ea19cdb2f9/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/697dfc426c9ee058e55487ea19cdb2f9/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/583002fbd1dcb8817c255872540dc0bf/transformed/jetified-lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/583002fbd1dcb8817c255872540dc0bf/transformed/jetified-lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/061d716c471318a83fc99a237d60c9c1/transformed/jetified-lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/061d716c471318a83fc99a237d60c9c1/transformed/jetified-lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /home/koalasa/.gradle/caches/8.13/transforms/1607f93eab7ac370221e27804ad7d5c9/transformed/jetified-accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /home/koalasa/.gradle/caches/8.13/transforms/1607f93eab7ac370221e27804ad7d5c9/transformed/jetified-accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] /home/koalasa/.gradle/caches/8.13/transforms/41ab2f26aaafb8ed6e02c8b87f82ff90/transformed/jetified-material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] /home/koalasa/.gradle/caches/8.13/transforms/41ab2f26aaafb8ed6e02c8b87f82ff90/transformed/jetified-material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] /home/koalasa/.gradle/caches/8.13/transforms/e5df5eed135d2e4f5efe9e255ab65774/transformed/jetified-material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] /home/koalasa/.gradle/caches/8.13/transforms/e5df5eed135d2e4f5efe9e255ab65774/transformed/jetified-material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/75e753f382ee60099e8011968628603d/transformed/jetified-ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/75e753f382ee60099e8011968628603d/transformed/jetified-ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.10.1] /home/koalasa/.gradle/caches/8.13/transforms/170020085c8c4168423b4175c82a8d2e/transformed/jetified-activity-ktx-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.10.1] /home/koalasa/.gradle/caches/8.13/transforms/170020085c8c4168423b4175c82a8d2e/transformed/jetified-activity-ktx-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.10.1] /home/koalasa/.gradle/caches/8.13/transforms/ca88b852aa79193d9d490f18eeec4977/transformed/jetified-activity-compose-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.10.1] /home/koalasa/.gradle/caches/8.13/transforms/ca88b852aa79193d9d490f18eeec4977/transformed/jetified-activity-compose-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-runtime-android:2.7.0] /home/koalasa/.gradle/caches/8.13/transforms/ecc5238fda9830aa1e3551510e6e19c0/transformed/jetified-room-runtime-release/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime-android:2.7.0] /home/koalasa/.gradle/caches/8.13/transforms/ecc5238fda9830aa1e3551510e6e19c0/transformed/jetified-room-runtime-release/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.7.0] /home/koalasa/.gradle/caches/8.13/transforms/d60eb5a1d9ca3cbb436fc20d43059f4a/transformed/jetified-room-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.7.0] /home/koalasa/.gradle/caches/8.13/transforms/d60eb5a1d9ca3cbb436fc20d43059f4a/transformed/jetified-room-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/eb3c52f85cc2c0f72107fb2796b61124/transformed/jetified-runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/eb3c52f85cc2c0f72107fb2796b61124/transformed/jetified-runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/a4d7f1a32a23ab67795350975b8dd57d/transformed/jetified-runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/a4d7f1a32a23ab67795350975b8dd57d/transformed/jetified-runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-splashscreen:1.0.1] /home/koalasa/.gradle/caches/8.13/transforms/8bff0bda39d809a5b4de2fc9671948ab/transformed/jetified-core-splashscreen-1.0.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core-splashscreen:1.0.1] /home/koalasa/.gradle/caches/8.13/transforms/8bff0bda39d809a5b4de2fc9671948ab/transformed/jetified-core-splashscreen-1.0.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/koalasa/.gradle/caches/8.13/transforms/76d209bedb5a2bd11e69f32834478874/transformed/jetified-annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/koalasa/.gradle/caches/8.13/transforms/76d209bedb5a2bd11e69f32834478874/transformed/jetified-annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/64b13e25997df38013e2af2f6645a9e9/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/64b13e25997df38013e2af2f6645a9e9/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/dc4563efc76da9b04241edfb11822890/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/dc4563efc76da9b04241edfb11822890/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/koalasa/.gradle/caches/8.13/transforms/a1614601951b79d8963d7cb0b3e00b17/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/koalasa/.gradle/caches/8.13/transforms/a1614601951b79d8963d7cb0b3e00b17/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/9559aa7ac24c99b81ac0fc98487cbbc6/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/9559aa7ac24c99b81ac0fc98487cbbc6/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/96a839472fc79ee33c33d2e5683be4a7/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/96a839472fc79ee33c33d2e5683be4a7/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] /home/koalasa/.gradle/caches/8.13/transforms/f656d4aaba49f3298d4155b2e6052052/transformed/jetified-tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /home/koalasa/.gradle/caches/8.13/transforms/f656d4aaba49f3298d4155b2e6052052/transformed/jetified-tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/42949f4f20b19ecb3f9e72ccd145cd02/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/42949f4f20b19ecb3f9e72ccd145cd02/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.documentfile:documentfile:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/7f7f3d0f821e62db1851d9649ac795ab/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/7f7f3d0f821e62db1851d9649ac795ab/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/7585b529098b0775cc29144356ca6c95/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/7585b529098b0775cc29144356ca6c95/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/283129631e364458be22e4d4ef74f6d0/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/283129631e364458be22e4d4ef74f6d0/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework-android:2.5.0] /home/koalasa/.gradle/caches/8.13/transforms/1ac8b9457183110509f51d1a3921b469/transformed/jetified-sqlite-framework-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework-android:2.5.0] /home/koalasa/.gradle/caches/8.13/transforms/1ac8b9457183110509f51d1a3921b469/transformed/jetified-sqlite-framework-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.5.0] /home/koalasa/.gradle/caches/8.13/transforms/246b9b2b7bd6678439f041458ac75d9c/transformed/jetified-sqlite-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.5.0] /home/koalasa/.gradle/caches/8.13/transforms/246b9b2b7bd6678439f041458ac75d9c/transformed/jetified-sqlite-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /home/koalasa/.gradle/caches/8.13/transforms/2608873a70b6d93cd546e83e90fcdfcf/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /home/koalasa/.gradle/caches/8.13/transforms/2608873a70b6d93cd546e83e90fcdfcf/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core-viewtree:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/c9a7740ac1e2abec7b80ee6d87b87e29/transformed/jetified-core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /home/koalasa/.gradle/caches/8.13/transforms/c9a7740ac1e2abec7b80ee6d87b87e29/transformed/jetified-core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.materialkolor:material-color-utilities-android:2.0.0] /home/koalasa/.gradle/caches/8.13/transforms/96e1b3db0e304192ce3cc0b1f9384237/transformed/jetified-material-color-utilities-release/AndroidManifest.xml:5:5-44
+MERGED from [com.materialkolor:material-color-utilities-android:2.0.0] /home/koalasa/.gradle/caches/8.13/transforms/96e1b3db0e304192ce3cc0b1f9384237/transformed/jetified-material-color-utilities-release/AndroidManifest.xml:5:5-44
+MERGED from [com.google.dagger:dagger-lint-aar:2.56] /home/koalasa/.gradle/caches/8.13/transforms/5df4b93db899d4ecb8eb30176b1712f2/transformed/jetified-dagger-lint-aar-2.56/AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:dagger-lint-aar:2.56] /home/koalasa/.gradle/caches/8.13/transforms/5df4b93db899d4ecb8eb30176b1712f2/transformed/jetified-dagger-lint-aar-2.56/AndroidManifest.xml:18:3-42
+	android:targetSdkVersion
+		INJECTED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml
+activity#androidx.glance.appwidget.action.ActionTrampolineActivity
+ADDED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:23:9-28:62
+	android:enabled
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:25:13-35
+	android:excludeFromRecents
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:26:13-46
+	android:exported
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:27:13-37
+	android:theme
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:28:13-59
+	android:name
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:24:13-85
+activity#androidx.glance.appwidget.action.InvisibleActionTrampolineActivity
+ADDED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:29:9-36:81
+	android:enabled
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:31:13-35
+	android:launchMode
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:33:13-48
+	android:noHistory
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:34:13-37
+	android:exported
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:32:13-37
+	android:theme
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:36:13-78
+	android:taskAffinity
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:35:13-91
+	android:name
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:30:13-94
+receiver#androidx.glance.appwidget.action.ActionCallbackBroadcastReceiver
+ADDED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:38:9-41:40
+	android:enabled
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:40:13-35
+	android:exported
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:41:13-37
+	android:name
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:39:13-92
+receiver#androidx.glance.appwidget.UnmanagedSessionReceiver
+ADDED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:42:9-45:40
+	android:enabled
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:44:13-35
+	android:exported
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:45:13-37
+	android:name
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:43:13-78
+receiver#androidx.glance.appwidget.MyPackageReplacedReceiver
+ADDED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:46:9-53:20
+	android:enabled
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:48:13-35
+	android:exported
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:49:13-37
+	android:name
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:47:13-79
+intent-filter#action:name:android.intent.action.MY_PACKAGE_REPLACED
+ADDED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:50:13-52:29
+action#android.intent.action.MY_PACKAGE_REPLACED
+ADDED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:51:17-84
+	android:name
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:51:25-81
+service#androidx.glance.appwidget.GlanceRemoteViewsService
+ADDED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:55:9-58:72
+	android:exported
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:57:13-36
+	android:permission
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:58:13-69
+	android:name
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:56:13-78
+uses-permission#android.permission.USE_BIOMETRIC
+ADDED from [androidx.biometric:biometric:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/3213add6fae1622f4b9a4d5d521d089a/transformed/biometric-1.1.0/AndroidManifest.xml:24:5-72
+	android:name
+		ADDED from [androidx.biometric:biometric:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/3213add6fae1622f4b9a4d5d521d089a/transformed/biometric-1.1.0/AndroidManifest.xml:24:22-69
+uses-permission#android.permission.USE_FINGERPRINT
+ADDED from [androidx.biometric:biometric:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/3213add6fae1622f4b9a4d5d521d089a/transformed/biometric-1.1.0/AndroidManifest.xml:27:5-74
+	android:name
+		ADDED from [androidx.biometric:biometric:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/3213add6fae1622f4b9a4d5d521d089a/transformed/biometric-1.1.0/AndroidManifest.xml:27:22-71
+uses-permission#android.permission.WAKE_LOCK
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:23:5-68
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:23:22-65
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:24:5-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:24:22-76
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:25:5-81
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:25:22-78
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:26:5-77
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:26:22-74
+service#androidx.work.impl.background.systemalarm.SystemAlarmService
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:39:9-45:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:42:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:43:13-37
+	tools:ignore
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:44:13-60
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:45:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:41:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:40:13-88
+service#androidx.work.impl.background.systemjob.SystemJobService
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:46:9-52:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:49:13-70
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:50:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:51:13-69
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:52:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:48:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:47:13-84
+service#androidx.work.impl.foreground.SystemForegroundService
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:53:9-59:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:56:13-77
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:57:13-37
+	tools:ignore
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:58:13-60
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:59:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:55:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:54:13-81
+receiver#androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:61:9-66:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:64:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:65:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:66:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:63:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:62:13-88
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:67:9-77:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:70:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:71:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:72:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:69:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:68:13-106
+intent-filter#action:name:android.intent.action.ACTION_POWER_CONNECTED+action:name:android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:73:13-76:29
+action#android.intent.action.ACTION_POWER_CONNECTED
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:74:17-87
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:74:25-84
+action#android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:75:17-90
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:75:25-87
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:78:9-88:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:81:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:82:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:83:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:80:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:79:13-104
+intent-filter#action:name:android.intent.action.BATTERY_LOW+action:name:android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:84:13-87:29
+action#android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:85:17-77
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:85:25-74
+action#android.intent.action.BATTERY_LOW
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:86:17-76
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:86:25-73
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:89:9-99:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:92:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:93:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:94:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:91:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:90:13-104
+intent-filter#action:name:android.intent.action.DEVICE_STORAGE_LOW+action:name:android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:95:13-98:29
+action#android.intent.action.DEVICE_STORAGE_LOW
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:96:17-83
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:96:25-80
+action#android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:97:17-82
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:97:25-79
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:100:9-109:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:103:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:104:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:105:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:102:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:101:13-103
+intent-filter#action:name:android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:106:13-108:29
+action#android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:107:17-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:107:25-76
+receiver#androidx.work.impl.background.systemalarm.RescheduleReceiver
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:110:9-121:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:113:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:114:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:115:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:112:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:111:13-88
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.TIMEZONE_CHANGED+action:name:android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:116:13-120:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:117:17-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:117:25-76
+action#android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:118:17-73
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:118:25-70
+action#android.intent.action.TIMEZONE_CHANGED
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:119:17-81
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:119:25-78
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:122:9-131:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:125:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:126:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:127:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:124:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:123:13-99
+intent-filter#action:name:androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:128:13-130:29
+action#androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:129:17-98
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:129:25-95
+receiver#androidx.work.impl.diagnostics.DiagnosticsReceiver
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:132:9-142:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:135:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:136:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:137:13-57
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:138:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:134:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:133:13-78
+intent-filter#action:name:androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:139:13-141:29
+action#androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:140:17-88
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:140:25-85
+service#androidx.core.widget.RemoteViewsCompatService
+ADDED from [androidx.core:core-remoteviews:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/ff638c953ee93a3597a160aa731d0011/transformed/jetified-core-remoteviews-1.1.0/AndroidManifest.xml:24:9-27:63
+	tools:ignore
+		ADDED from [androidx.core:core-remoteviews:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/ff638c953ee93a3597a160aa731d0011/transformed/jetified-core-remoteviews-1.1.0/AndroidManifest.xml:27:13-60
+	android:permission
+		ADDED from [androidx.core:core-remoteviews:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/ff638c953ee93a3597a160aa731d0011/transformed/jetified-core-remoteviews-1.1.0/AndroidManifest.xml:26:13-69
+	android:name
+		ADDED from [androidx.core:core-remoteviews:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/ff638c953ee93a3597a160aa731d0011/transformed/jetified-core-remoteviews-1.1.0/AndroidManifest.xml:25:13-73
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/c7e510eb8757de440a3e4c03e036a713/transformed/jetified-ui-tooling-release/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/c7e510eb8757de440a3e4c03e036a713/transformed/jetified-ui-tooling-release/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/c7e510eb8757de440a3e4c03e036a713/transformed/jetified-ui-tooling-release/AndroidManifest.xml:24:13-71
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/801b988a6d4a5f8ed1676968eb982e9c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/801b988a6d4a5f8ed1676968eb982e9c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/801b988a6d4a5f8ed1676968eb982e9c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.16.0] /home/koalasa/.gradle/caches/8.13/transforms/09502f63f170e58bb02e5478159d8d13/transformed/core-1.16.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.16.0] /home/koalasa/.gradle/caches/8.13/transforms/09502f63f170e58bb02e5478159d8d13/transformed/core-1.16.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.16.0] /home/koalasa/.gradle/caches/8.13/transforms/09502f63f170e58bb02e5478159d8d13/transformed/core-1.16.0/AndroidManifest.xml:23:9-81
+permission#com.opennotes.play.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.16.0] /home/koalasa/.gradle/caches/8.13/transforms/09502f63f170e58bb02e5478159d8d13/transformed/core-1.16.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.16.0] /home/koalasa/.gradle/caches/8.13/transforms/09502f63f170e58bb02e5478159d8d13/transformed/core-1.16.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.16.0] /home/koalasa/.gradle/caches/8.13/transforms/09502f63f170e58bb02e5478159d8d13/transformed/core-1.16.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.16.0] /home/koalasa/.gradle/caches/8.13/transforms/09502f63f170e58bb02e5478159d8d13/transformed/core-1.16.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.16.0] /home/koalasa/.gradle/caches/8.13/transforms/09502f63f170e58bb02e5478159d8d13/transformed/core-1.16.0/AndroidManifest.xml:26:22-94
+uses-permission#com.opennotes.play.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.16.0] /home/koalasa/.gradle/caches/8.13/transforms/09502f63f170e58bb02e5478159d8d13/transformed/core-1.16.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.16.0] /home/koalasa/.gradle/caches/8.13/transforms/09502f63f170e58bb02e5478159d8d13/transformed/core-1.16.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/2cbfed73827ade932e00d9a9c2c197bb/transformed/jetified-lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/2cbfed73827ade932e00d9a9c2c197bb/transformed/jetified-lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/2cbfed73827ade932e00d9a9c2c197bb/transformed/jetified-lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime-android:2.7.0] /home/koalasa/.gradle/caches/8.13/transforms/ecc5238fda9830aa1e3551510e6e19c0/transformed/jetified-room-runtime-release/AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime-android:2.7.0] /home/koalasa/.gradle/caches/8.13/transforms/ecc5238fda9830aa1e3551510e6e19c0/transformed/jetified-room-runtime-release/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime-android:2.7.0] /home/koalasa/.gradle/caches/8.13/transforms/ecc5238fda9830aa1e3551510e6e19c0/transformed/jetified-room-runtime-release/AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime-android:2.7.0] /home/koalasa/.gradle/caches/8.13/transforms/ecc5238fda9830aa1e3551510e6e19c0/transformed/jetified-room-runtime-release/AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime-android:2.7.0] /home/koalasa/.gradle/caches/8.13/transforms/ecc5238fda9830aa1e3551510e6e19c0/transformed/jetified-room-runtime-release/AndroidManifest.xml:25:13-74
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:50:25-92

@@ -1,0 +1,1074 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<!--
+3  ~ /*
+4  ~  *  Copyright (c) 2026 Dhanush Sugganahalli <dhanush41230@gmail.com>
+5  ~  *
+6  ~  *  This program is free software; you can redistribute it and/or modify it under
+7  ~  *  the terms of the GNU General Public License as published by the Free Software
+8  ~  *  Foundation; either version 3 of the License, or (at your option) any later
+9  ~  *  version.
+10  ~  *
+11  ~  *  This program is distributed in the hope that it will be useful, but WITHOUT ANY
+12  ~  *  WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+13  ~  *  PARTICULAR PURPOSE. See the GNU General Public License for more details.
+14  ~  *
+15  ~  *  You should have received a copy of the GNU General Public License along with
+16  ~  *  this program.  If not, see <http://www.gnu.org/licenses/>.
+17  ~  */
+18-->
+19<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+20    package="com.opennotes.play"
+21    android:versionCode="16"
+22    android:versionName="1.4.2" >
+23
+24    <uses-sdk
+25        android:minSdkVersion="26"
+26        android:targetSdkVersion="36" />
+27
+28    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+28-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:23:5-77
+28-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:23:22-74
+29    <uses-permission android:name="android.permission.USE_BIOMETRIC" /> <!-- suppress DeprecatedClassUsageInspection -->
+29-->[androidx.biometric:biometric:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/3213add6fae1622f4b9a4d5d521d089a/transformed/biometric-1.1.0/AndroidManifest.xml:24:5-72
+29-->[androidx.biometric:biometric:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/3213add6fae1622f4b9a4d5d521d089a/transformed/biometric-1.1.0/AndroidManifest.xml:24:22-69
+30    <uses-permission android:name="android.permission.USE_FINGERPRINT" />
+30-->[androidx.biometric:biometric:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/3213add6fae1622f4b9a4d5d521d089a/transformed/biometric-1.1.0/AndroidManifest.xml:27:5-74
+30-->[androidx.biometric:biometric:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/3213add6fae1622f4b9a4d5d521d089a/transformed/biometric-1.1.0/AndroidManifest.xml:27:22-71
+31    <uses-permission android:name="android.permission.WAKE_LOCK" />
+31-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:23:5-68
+31-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:23:22-65
+32    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+32-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:24:5-79
+32-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:24:22-76
+33    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+33-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:25:5-81
+33-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:25:22-78
+34    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+34-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:26:5-77
+34-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:26:22-74
+35
+36    <permission
+36-->[androidx.core:core:1.16.0] /home/koalasa/.gradle/caches/8.13/transforms/09502f63f170e58bb02e5478159d8d13/transformed/core-1.16.0/AndroidManifest.xml:22:5-24:47
+37        android:name="com.opennotes.play.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+37-->[androidx.core:core:1.16.0] /home/koalasa/.gradle/caches/8.13/transforms/09502f63f170e58bb02e5478159d8d13/transformed/core-1.16.0/AndroidManifest.xml:23:9-81
+38        android:protectionLevel="signature" />
+38-->[androidx.core:core:1.16.0] /home/koalasa/.gradle/caches/8.13/transforms/09502f63f170e58bb02e5478159d8d13/transformed/core-1.16.0/AndroidManifest.xml:24:9-44
+39
+40    <uses-permission android:name="com.opennotes.play.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+40-->[androidx.core:core:1.16.0] /home/koalasa/.gradle/caches/8.13/transforms/09502f63f170e58bb02e5478159d8d13/transformed/core-1.16.0/AndroidManifest.xml:26:5-97
+40-->[androidx.core:core:1.16.0] /home/koalasa/.gradle/caches/8.13/transforms/09502f63f170e58bb02e5478159d8d13/transformed/core-1.16.0/AndroidManifest.xml:26:22-94
+41
+42    <application
+42-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:25:5-386:19
+43        android:name="com.opennotes.OpenNotes"
+43-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:26:9-34
+44        android:allowBackup="false"
+44-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:27:9-36
+45        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+45-->[androidx.core:core:1.16.0] /home/koalasa/.gradle/caches/8.13/transforms/09502f63f170e58bb02e5478159d8d13/transformed/core-1.16.0/AndroidManifest.xml:28:18-86
+46        android:debuggable="true"
+47        android:enableOnBackInvokedCallback="true"
+47-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:32:9-51
+48        android:extractNativeLibs="false"
+49        android:icon="@mipmap/ic_launcher"
+49-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:28:9-43
+50        android:label="@string/app_name"
+50-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:29:9-41
+51        android:localeConfig="@xml/_generated_res_locale_config"
+52        android:roundIcon="@mipmap/ic_launcher_round"
+52-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:30:9-54
+53        android:supportsRtl="true" >
+53-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:31:9-35
+54        <service
+54-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:35:9-42:19
+55            android:name="androidx.appcompat.app.AppLocalesMetadataHolderService"
+55-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:36:13-82
+56            android:enabled="false"
+56-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:37:13-36
+57            android:exported="false" >
+57-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:38:13-37
+58            <meta-data
+58-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:39:13-41:40
+59                android:name="autoStoreLocales"
+59-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:40:17-48
+60                android:value="true" />
+60-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:41:17-37
+61        </service>
+62
+63        <activity
+63-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:44:9-56:20
+64            android:name="com.opennotes.notes.presentation.MainActivity"
+64-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:45:13-73
+65            android:exported="true"
+65-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:46:13-36
+66            android:label="@string/app_name"
+66-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:47:13-45
+67            android:theme="@style/Theme.OpenNotes"
+67-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:48:13-51
+68            android:windowSoftInputMode="adjustResize" >
+68-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:49:13-55
+69            <intent-filter>
+69-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:50:13-55:29
+70                <action android:name="android.intent.action.VIEW" />
+70-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:51:17-69
+70-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:51:25-66
+71
+72                <category android:name="android.intent.category.DEFAULT" />
+72-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:52:17-76
+72-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:52:27-73
+73                <category android:name="android.intent.category.BROWSABLE" />
+73-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:53:17-78
+73-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:53:27-75
+74
+75                <data
+75-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:54:17-72
+76                    android:host="note"
+76-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:54:50-69
+77                    android:scheme="opennotes" />
+77-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:54:23-49
+78            </intent-filter>
+79        </activity>
+80
+81        <activity-alias
+81-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:373:9-384:26
+82            android:name="com.opennotes.featureNode.presentation.MainActivityBlack"
+82-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:374:13-84
+83            android:enabled="false"
+83-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:375:13-36
+84            android:exported="true"
+84-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:376:13-36
+85            android:icon="@mipmap/ic_launcher_black"
+85-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:377:13-53
+86            android:roundIcon="@mipmap/ic_launcher_black_round"
+86-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:378:13-64
+87            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
+87-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:379:13-83
+88            <intent-filter>
+88-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+89                <action android:name="android.intent.action.MAIN" />
+89-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
+89-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+90
+91                <category android:name="android.intent.category.LAUNCHER" />
+91-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
+91-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+92            </intent-filter>
+93        </activity-alias>
+94        <activity-alias
+94-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:361:9-372:26
+95            android:name="com.opennotes.featureNode.presentation.MainActivityBlueGrey"
+95-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:362:13-87
+96            android:enabled="false"
+96-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:363:13-36
+97            android:exported="true"
+97-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:364:13-36
+98            android:icon="@mipmap/ic_launcher_blue_grey"
+98-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:365:13-57
+99            android:roundIcon="@mipmap/ic_launcher_blue_grey_round"
+99-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:366:13-68
+100            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
+100-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:367:13-83
+101            <intent-filter>
+101-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+102                <action android:name="android.intent.action.MAIN" />
+102-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
+102-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+103
+104                <category android:name="android.intent.category.LAUNCHER" />
+104-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
+104-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+105            </intent-filter>
+106        </activity-alias>
+107        <activity-alias
+107-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:348:9-359:26
+108            android:name="com.opennotes.featureNode.presentation.MainActivityGrey"
+108-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:349:13-83
+109            android:enabled="false"
+109-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:350:13-36
+110            android:exported="true"
+110-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:351:13-36
+111            android:icon="@mipmap/ic_launcher_grey"
+111-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:352:13-52
+112            android:roundIcon="@mipmap/ic_launcher_grey_round"
+112-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:353:13-63
+113            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
+113-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:354:13-83
+114            <intent-filter>
+114-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+115                <action android:name="android.intent.action.MAIN" />
+115-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
+115-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+116
+117                <category android:name="android.intent.category.LAUNCHER" />
+117-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
+117-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+118            </intent-filter>
+119        </activity-alias>
+120        <activity-alias
+120-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:335:9-346:26
+121            android:name="com.opennotes.featureNode.presentation.MainActivityBrown"
+121-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:336:13-84
+122            android:enabled="false"
+122-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:337:13-36
+123            android:exported="true"
+123-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:338:13-36
+124            android:icon="@mipmap/ic_launcher_brown"
+124-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:339:13-53
+125            android:roundIcon="@mipmap/ic_launcher_brown_round"
+125-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:340:13-64
+126            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
+126-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:341:13-83
+127            <intent-filter>
+127-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+128                <action android:name="android.intent.action.MAIN" />
+128-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
+128-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+129
+130                <category android:name="android.intent.category.LAUNCHER" />
+130-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
+130-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+131            </intent-filter>
+132        </activity-alias>
+133        <activity-alias
+133-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:322:9-333:26
+134            android:name="com.opennotes.featureNode.presentation.MainActivityDeepOrange"
+134-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:323:13-89
+135            android:enabled="false"
+135-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:324:13-36
+136            android:exported="true"
+136-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:325:13-36
+137            android:icon="@mipmap/ic_launcher_deep_orange"
+137-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:326:13-59
+138            android:roundIcon="@mipmap/ic_launcher_deep_orange_round"
+138-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:327:13-70
+139            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
+139-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:328:13-83
+140            <intent-filter>
+140-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+141                <action android:name="android.intent.action.MAIN" />
+141-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
+141-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+142
+143                <category android:name="android.intent.category.LAUNCHER" />
+143-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
+143-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+144            </intent-filter>
+145        </activity-alias>
+146        <activity-alias
+146-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:309:9-320:26
+147            android:name="com.opennotes.featureNode.presentation.MainActivityOrange"
+147-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:310:13-85
+148            android:enabled="false"
+148-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:311:13-36
+149            android:exported="true"
+149-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:312:13-36
+150            android:icon="@mipmap/ic_launcher_orange"
+150-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:313:13-54
+151            android:roundIcon="@mipmap/ic_launcher_orange_round"
+151-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:314:13-65
+152            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
+152-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:315:13-83
+153            <intent-filter>
+153-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+154                <action android:name="android.intent.action.MAIN" />
+154-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
+154-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+155
+156                <category android:name="android.intent.category.LAUNCHER" />
+156-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
+156-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+157            </intent-filter>
+158        </activity-alias>
+159        <activity-alias
+159-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:296:9-307:26
+160            android:name="com.opennotes.featureNode.presentation.MainActivityAmber"
+160-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:297:13-84
+161            android:enabled="false"
+161-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:298:13-36
+162            android:exported="true"
+162-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:299:13-36
+163            android:icon="@mipmap/ic_launcher_amber"
+163-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:300:13-53
+164            android:roundIcon="@mipmap/ic_launcher_amber_round"
+164-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:301:13-64
+165            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
+165-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:302:13-83
+166            <intent-filter>
+166-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+167                <action android:name="android.intent.action.MAIN" />
+167-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
+167-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+168
+169                <category android:name="android.intent.category.LAUNCHER" />
+169-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
+169-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+170            </intent-filter>
+171        </activity-alias>
+172        <activity-alias
+172-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:283:9-294:26
+173            android:name="com.opennotes.featureNode.presentation.MainActivityYellow"
+173-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:284:13-85
+174            android:enabled="false"
+174-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:285:13-36
+175            android:exported="true"
+175-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:286:13-36
+176            android:icon="@mipmap/ic_launcher_yellow"
+176-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:287:13-54
+177            android:roundIcon="@mipmap/ic_launcher_yellow_round"
+177-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:288:13-65
+178            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
+178-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:289:13-83
+179            <intent-filter>
+179-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+180                <action android:name="android.intent.action.MAIN" />
+180-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
+180-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+181
+182                <category android:name="android.intent.category.LAUNCHER" />
+182-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
+182-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+183            </intent-filter>
+184        </activity-alias>
+185        <activity-alias
+185-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:270:9-281:26
+186            android:name="com.opennotes.featureNode.presentation.MainActivityLime"
+186-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:271:13-83
+187            android:enabled="false"
+187-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:272:13-36
+188            android:exported="true"
+188-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:273:13-36
+189            android:icon="@mipmap/ic_launcher_lime"
+189-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:274:13-52
+190            android:roundIcon="@mipmap/ic_launcher_lime_round"
+190-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:275:13-63
+191            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
+191-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:276:13-83
+192            <intent-filter>
+192-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+193                <action android:name="android.intent.action.MAIN" />
+193-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
+193-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+194
+195                <category android:name="android.intent.category.LAUNCHER" />
+195-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
+195-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+196            </intent-filter>
+197        </activity-alias>
+198        <activity-alias
+198-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:257:9-268:26
+199            android:name="com.opennotes.featureNode.presentation.MainActivityLightGreen"
+199-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:258:13-89
+200            android:enabled="false"
+200-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:259:13-36
+201            android:exported="true"
+201-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:260:13-36
+202            android:icon="@mipmap/ic_launcher_light_green"
+202-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:261:13-59
+203            android:roundIcon="@mipmap/ic_launcher_light_green_round"
+203-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:262:13-70
+204            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
+204-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:263:13-83
+205            <intent-filter>
+205-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+206                <action android:name="android.intent.action.MAIN" />
+206-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
+206-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+207
+208                <category android:name="android.intent.category.LAUNCHER" />
+208-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
+208-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+209            </intent-filter>
+210        </activity-alias>
+211        <activity-alias
+211-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:244:9-255:26
+212            android:name="com.opennotes.featureNode.presentation.MainActivityGreen"
+212-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:245:13-84
+213            android:enabled="false"
+213-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:246:13-36
+214            android:exported="true"
+214-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:247:13-36
+215            android:icon="@mipmap/ic_launcher_green"
+215-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:248:13-53
+216            android:roundIcon="@mipmap/ic_launcher_green_round"
+216-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:249:13-64
+217            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
+217-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:250:13-83
+218            <intent-filter>
+218-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+219                <action android:name="android.intent.action.MAIN" />
+219-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
+219-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+220
+221                <category android:name="android.intent.category.LAUNCHER" />
+221-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
+221-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+222            </intent-filter>
+223        </activity-alias>
+224        <activity-alias
+224-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:231:9-242:26
+225            android:name="com.opennotes.featureNode.presentation.MainActivityTeal"
+225-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:232:13-83
+226            android:enabled="false"
+226-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:233:13-36
+227            android:exported="true"
+227-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:234:13-36
+228            android:icon="@mipmap/ic_launcher_teal"
+228-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:235:13-52
+229            android:roundIcon="@mipmap/ic_launcher_teal_round"
+229-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:236:13-63
+230            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
+230-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:237:13-83
+231            <intent-filter>
+231-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+232                <action android:name="android.intent.action.MAIN" />
+232-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
+232-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+233
+234                <category android:name="android.intent.category.LAUNCHER" />
+234-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
+234-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+235            </intent-filter>
+236        </activity-alias>
+237        <activity-alias
+237-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:218:9-229:26
+238            android:name="com.opennotes.featureNode.presentation.MainActivityCyan"
+238-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:219:13-83
+239            android:enabled="false"
+239-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:220:13-36
+240            android:exported="true"
+240-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:221:13-36
+241            android:icon="@mipmap/ic_launcher_cyan"
+241-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:222:13-52
+242            android:roundIcon="@mipmap/ic_launcher_cyan_round"
+242-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:223:13-63
+243            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
+243-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:224:13-83
+244            <intent-filter>
+244-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+245                <action android:name="android.intent.action.MAIN" />
+245-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
+245-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+246
+247                <category android:name="android.intent.category.LAUNCHER" />
+247-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
+247-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+248            </intent-filter>
+249        </activity-alias>
+250        <activity-alias
+250-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:205:9-216:26
+251            android:name="com.opennotes.featureNode.presentation.MainActivityLightBlue"
+251-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:206:13-88
+252            android:enabled="false"
+252-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:207:13-36
+253            android:exported="true"
+253-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:208:13-36
+254            android:icon="@mipmap/ic_launcher_light_blue"
+254-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:209:13-58
+255            android:roundIcon="@mipmap/ic_launcher_light_blue_round"
+255-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:210:13-69
+256            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
+256-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:211:13-83
+257            <intent-filter>
+257-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+258                <action android:name="android.intent.action.MAIN" />
+258-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
+258-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+259
+260                <category android:name="android.intent.category.LAUNCHER" />
+260-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
+260-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+261            </intent-filter>
+262        </activity-alias>
+263        <activity-alias
+263-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:192:9-203:26
+264            android:name="com.opennotes.featureNode.presentation.MainActivityBlue"
+264-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:193:13-83
+265            android:enabled="false"
+265-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:194:13-36
+266            android:exported="true"
+266-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:195:13-36
+267            android:icon="@mipmap/ic_launcher_blue"
+267-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:196:13-52
+268            android:roundIcon="@mipmap/ic_launcher_blue_round"
+268-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:197:13-63
+269            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
+269-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:198:13-83
+270            <intent-filter>
+270-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+271                <action android:name="android.intent.action.MAIN" />
+271-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
+271-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+272
+273                <category android:name="android.intent.category.LAUNCHER" />
+273-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
+273-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+274            </intent-filter>
+275        </activity-alias>
+276        <activity-alias
+276-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:179:9-190:26
+277            android:name="com.opennotes.featureNode.presentation.MainActivityIndigo"
+277-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:180:13-85
+278            android:enabled="false"
+278-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:181:13-36
+279            android:exported="true"
+279-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:182:13-36
+280            android:icon="@mipmap/ic_launcher_indigo"
+280-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:183:13-54
+281            android:roundIcon="@mipmap/ic_launcher_indigo_round"
+281-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:184:13-65
+282            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
+282-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:185:13-83
+283            <intent-filter>
+283-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+284                <action android:name="android.intent.action.MAIN" />
+284-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
+284-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+285
+286                <category android:name="android.intent.category.LAUNCHER" />
+286-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
+286-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+287            </intent-filter>
+288        </activity-alias>
+289        <activity-alias
+289-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:166:9-177:26
+290            android:name="com.opennotes.featureNode.presentation.MainActivityDeepPurple"
+290-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:167:13-89
+291            android:enabled="false"
+291-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:168:13-36
+292            android:exported="true"
+292-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:169:13-36
+293            android:icon="@mipmap/ic_launcher_deep_purple"
+293-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:170:13-59
+294            android:roundIcon="@mipmap/ic_launcher_deep_purple_round"
+294-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:171:13-70
+295            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
+295-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:172:13-83
+296            <intent-filter>
+296-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+297                <action android:name="android.intent.action.MAIN" />
+297-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
+297-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+298
+299                <category android:name="android.intent.category.LAUNCHER" />
+299-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
+299-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+300            </intent-filter>
+301        </activity-alias>
+302        <activity-alias
+302-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:153:9-164:26
+303            android:name="com.opennotes.featureNode.presentation.MainActivityPurple"
+303-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:154:13-85
+304            android:enabled="false"
+304-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:155:13-36
+305            android:exported="true"
+305-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:156:13-36
+306            android:icon="@mipmap/ic_launcher_purple"
+306-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:157:13-54
+307            android:roundIcon="@mipmap/ic_launcher_purple_round"
+307-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:158:13-65
+308            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
+308-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:159:13-83
+309            <intent-filter>
+309-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+310                <action android:name="android.intent.action.MAIN" />
+310-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
+310-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+311
+312                <category android:name="android.intent.category.LAUNCHER" />
+312-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
+312-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+313            </intent-filter>
+314        </activity-alias>
+315        <activity-alias
+315-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:140:9-151:26
+316            android:name="com.opennotes.featureNode.presentation.MainActivityPink"
+316-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:141:13-83
+317            android:enabled="false"
+317-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:142:13-36
+318            android:exported="true"
+318-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:143:13-36
+319            android:icon="@mipmap/ic_launcher_pink"
+319-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:144:13-52
+320            android:roundIcon="@mipmap/ic_launcher_pink_round"
+320-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:145:13-63
+321            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
+321-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:146:13-83
+322            <intent-filter>
+322-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+323                <action android:name="android.intent.action.MAIN" />
+323-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
+323-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+324
+325                <category android:name="android.intent.category.LAUNCHER" />
+325-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
+325-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+326            </intent-filter>
+327        </activity-alias>
+328        <activity-alias
+328-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:127:9-138:26
+329            android:name="com.opennotes.featureNode.presentation.MainActivityRed"
+329-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:128:13-82
+330            android:enabled="false"
+330-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:129:13-36
+331            android:exported="true"
+331-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:130:13-36
+332            android:icon="@mipmap/ic_launcher_red"
+332-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:131:13-51
+333            android:roundIcon="@mipmap/ic_launcher_red_round"
+333-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:132:13-62
+334            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
+334-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:133:13-83
+335            <intent-filter>
+335-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+336                <action android:name="android.intent.action.MAIN" />
+336-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
+336-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+337
+338                <category android:name="android.intent.category.LAUNCHER" />
+338-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
+338-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+339            </intent-filter>
+340        </activity-alias>
+341        <activity-alias
+341-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:58:9-69:26
+342            android:name="com.opennotes.featureNode.presentation.MainActivityDefault"
+342-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:59:13-86
+343            android:enabled="true"
+343-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:60:13-35
+344            android:exported="true"
+344-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:61:13-36
+345            android:icon="@mipmap/ic_launcher"
+345-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:62:13-47
+346            android:roundIcon="@mipmap/ic_launcher_round"
+346-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:63:13-58
+347            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
+347-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:64:13-83
+348            <intent-filter>
+348-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+349                <action android:name="android.intent.action.MAIN" />
+349-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
+349-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+350
+351                <category android:name="android.intent.category.LAUNCHER" />
+351-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
+351-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+352            </intent-filter>
+353        </activity-alias>
+354
+355        <activity
+355-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:71:9-78:20
+356            android:name="com.opennotes.widget.NotesWidgetConfigActivity"
+356-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:72:13-61
+357            android:exported="true"
+357-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:73:13-36
+358            android:theme="@style/Theme.OpenNotes" >
+358-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:74:13-51
+359            <intent-filter>
+359-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:75:13-77:29
+360                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
+360-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:76:17-87
+360-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:76:25-84
+361            </intent-filter>
+362        </activity>
+363
+364        <provider
+365            android:name="androidx.core.content.FileProvider"
+365-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:81:13-62
+366            android:authorities="com.opennotes.play.fileprovider"
+366-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:82:13-64
+367            android:exported="false"
+367-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:83:13-37
+368            android:grantUriPermissions="true" >
+368-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:84:13-47
+369            <meta-data
+369-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:85:13-87:58
+370                android:name="android.support.FILE_PROVIDER_PATHS"
+370-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:86:17-67
+371                android:resource="@xml/provider_paths" />
+371-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:87:17-55
+372        </provider>
+373
+374        <receiver
+374-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:90:9-100:20
+375            android:name="com.opennotes.widget.NotesWidgetReceiver"
+375-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:91:13-55
+376            android:exported="true"
+376-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:93:13-36
+377            android:label="Notes" >
+377-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:92:13-34
+378            <intent-filter>
+378-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:94:13-96:29
+379                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+379-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:95:17-84
+379-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:95:25-81
+380            </intent-filter>
+381
+382            <meta-data
+382-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:97:13-99:61
+383                android:name="android.appwidget.provider"
+383-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:98:17-58
+384                android:resource="@xml/notes_widget_info" />
+384-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:99:17-58
+385        </receiver>
+386        <receiver
+386-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:102:9-112:20
+387            android:name="com.opennotes.widget.AddNoteReceiver"
+387-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:103:13-51
+388            android:exported="true"
+388-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:105:13-36
+389            android:label="Add Note" >
+389-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:104:13-37
+390            <intent-filter>
+390-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:94:13-96:29
+391                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+391-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:95:17-84
+391-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:95:25-81
+392            </intent-filter>
+393
+394            <meta-data
+394-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:97:13-99:61
+395                android:name="android.appwidget.provider"
+395-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:98:17-58
+396                android:resource="@xml/add_note_widget_info" />
+396-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:99:17-58
+397        </receiver>
+398
+399        <provider
+400            android:name="androidx.startup.InitializationProvider"
+400-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:115:13-67
+401            android:authorities="com.opennotes.play.androidx-startup"
+401-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:116:13-68
+402            android:exported="false" >
+402-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:117:13-37
+403            <meta-data
+403-->[androidx.emoji2:emoji2:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/801b988a6d4a5f8ed1676968eb982e9c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+404                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+404-->[androidx.emoji2:emoji2:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/801b988a6d4a5f8ed1676968eb982e9c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:30:17-75
+405                android:value="androidx.startup" />
+405-->[androidx.emoji2:emoji2:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/801b988a6d4a5f8ed1676968eb982e9c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:31:17-49
+406            <meta-data
+406-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/2cbfed73827ade932e00d9a9c2c197bb/transformed/jetified-lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+407                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+407-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/2cbfed73827ade932e00d9a9c2c197bb/transformed/jetified-lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+408                android:value="androidx.startup" />
+408-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/koalasa/.gradle/caches/8.13/transforms/2cbfed73827ade932e00d9a9c2c197bb/transformed/jetified-lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+409            <meta-data
+409-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+410                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+410-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+411                android:value="androidx.startup" />
+411-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+412        </provider>
+413
+414        <activity
+414-->[androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:23:9-28:62
+415            android:name="androidx.glance.appwidget.action.ActionTrampolineActivity"
+415-->[androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:24:13-85
+416            android:enabled="true"
+416-->[androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:25:13-35
+417            android:excludeFromRecents="true"
+417-->[androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:26:13-46
+418            android:exported="false"
+418-->[androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:27:13-37
+419            android:theme="@android:style/Theme.NoDisplay" />
+419-->[androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:28:13-59
+420        <activity
+420-->[androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:29:9-36:81
+421            android:name="androidx.glance.appwidget.action.InvisibleActionTrampolineActivity"
+421-->[androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:30:13-94
+422            android:enabled="true"
+422-->[androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:31:13-35
+423            android:exported="false"
+423-->[androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:32:13-37
+424            android:launchMode="singleInstance"
+424-->[androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:33:13-48
+425            android:noHistory="true"
+425-->[androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:34:13-37
+426            android:taskAffinity="androidx.glance.appwidget.ListAdapterCallbackTrampoline"
+426-->[androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:35:13-91
+427            android:theme="@style/Widget.Glance.AppWidget.CallbackTrampoline" />
+427-->[androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:36:13-78
+428
+429        <receiver
+429-->[androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:38:9-41:40
+430            android:name="androidx.glance.appwidget.action.ActionCallbackBroadcastReceiver"
+430-->[androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:39:13-92
+431            android:enabled="true"
+431-->[androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:40:13-35
+432            android:exported="false" />
+432-->[androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:41:13-37
+433        <receiver
+433-->[androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:42:9-45:40
+434            android:name="androidx.glance.appwidget.UnmanagedSessionReceiver"
+434-->[androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:43:13-78
+435            android:enabled="true"
+435-->[androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:44:13-35
+436            android:exported="false" />
+436-->[androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:45:13-37
+437        <receiver
+437-->[androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:46:9-53:20
+438            android:name="androidx.glance.appwidget.MyPackageReplacedReceiver"
+438-->[androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:47:13-79
+439            android:enabled="true"
+439-->[androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:48:13-35
+440            android:exported="false" >
+440-->[androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:49:13-37
+441            <intent-filter>
+441-->[androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:50:13-52:29
+442                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+442-->[androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:51:17-84
+442-->[androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:51:25-81
+443            </intent-filter>
+444        </receiver>
+445
+446        <service
+446-->[androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:55:9-58:72
+447            android:name="androidx.glance.appwidget.GlanceRemoteViewsService"
+447-->[androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:56:13-78
+448            android:exported="true"
+448-->[androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:57:13-36
+449            android:permission="android.permission.BIND_REMOTEVIEWS" />
+449-->[androidx.glance:glance-appwidget:1.1.1] /home/koalasa/.gradle/caches/8.13/transforms/d96aa2988c44c02e1c786d22ba5c895f/transformed/jetified-glance-appwidget-1.1.1/AndroidManifest.xml:58:13-69
+450        <service
+450-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:39:9-45:35
+451            android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+451-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:40:13-88
+452            android:directBootAware="false"
+452-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:41:13-44
+453            android:enabled="@bool/enable_system_alarm_service_default"
+453-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:42:13-72
+454            android:exported="false" />
+454-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:43:13-37
+455        <service
+455-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:46:9-52:35
+456            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+456-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:47:13-84
+457            android:directBootAware="false"
+457-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:48:13-44
+458            android:enabled="@bool/enable_system_job_service_default"
+458-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:49:13-70
+459            android:exported="true"
+459-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:50:13-36
+460            android:permission="android.permission.BIND_JOB_SERVICE" />
+460-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:51:13-69
+461        <service
+461-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:53:9-59:35
+462            android:name="androidx.work.impl.foreground.SystemForegroundService"
+462-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:54:13-81
+463            android:directBootAware="false"
+463-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:55:13-44
+464            android:enabled="@bool/enable_system_foreground_service_default"
+464-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:56:13-77
+465            android:exported="false" />
+465-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:57:13-37
+466
+467        <receiver
+467-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:61:9-66:35
+468            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+468-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:62:13-88
+469            android:directBootAware="false"
+469-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:63:13-44
+470            android:enabled="true"
+470-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:64:13-35
+471            android:exported="false" />
+471-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:65:13-37
+472        <receiver
+472-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:67:9-77:20
+473            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+473-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:68:13-106
+474            android:directBootAware="false"
+474-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:69:13-44
+475            android:enabled="false"
+475-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:70:13-36
+476            android:exported="false" >
+476-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:71:13-37
+477            <intent-filter>
+477-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:73:13-76:29
+478                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+478-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:74:17-87
+478-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:74:25-84
+479                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+479-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:75:17-90
+479-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:75:25-87
+480            </intent-filter>
+481        </receiver>
+482        <receiver
+482-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:78:9-88:20
+483            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+483-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:79:13-104
+484            android:directBootAware="false"
+484-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:80:13-44
+485            android:enabled="false"
+485-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:81:13-36
+486            android:exported="false" >
+486-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:82:13-37
+487            <intent-filter>
+487-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:84:13-87:29
+488                <action android:name="android.intent.action.BATTERY_OKAY" />
+488-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:85:17-77
+488-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:85:25-74
+489                <action android:name="android.intent.action.BATTERY_LOW" />
+489-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:86:17-76
+489-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:86:25-73
+490            </intent-filter>
+491        </receiver>
+492        <receiver
+492-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:89:9-99:20
+493            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+493-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:90:13-104
+494            android:directBootAware="false"
+494-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:91:13-44
+495            android:enabled="false"
+495-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:92:13-36
+496            android:exported="false" >
+496-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:93:13-37
+497            <intent-filter>
+497-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:95:13-98:29
+498                <action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
+498-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:96:17-83
+498-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:96:25-80
+499                <action android:name="android.intent.action.DEVICE_STORAGE_OK" />
+499-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:97:17-82
+499-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:97:25-79
+500            </intent-filter>
+501        </receiver>
+502        <receiver
+502-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:100:9-109:20
+503            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+503-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:101:13-103
+504            android:directBootAware="false"
+504-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:102:13-44
+505            android:enabled="false"
+505-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:103:13-36
+506            android:exported="false" >
+506-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:104:13-37
+507            <intent-filter>
+507-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:106:13-108:29
+508                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+508-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:107:17-79
+508-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:107:25-76
+509            </intent-filter>
+510        </receiver>
+511        <receiver
+511-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:110:9-121:20
+512            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+512-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:111:13-88
+513            android:directBootAware="false"
+513-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:112:13-44
+514            android:enabled="false"
+514-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:113:13-36
+515            android:exported="false" >
+515-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:114:13-37
+516            <intent-filter>
+516-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:116:13-120:29
+517                <action android:name="android.intent.action.BOOT_COMPLETED" />
+517-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:117:17-79
+517-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:117:25-76
+518                <action android:name="android.intent.action.TIME_SET" />
+518-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:118:17-73
+518-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:118:25-70
+519                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+519-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:119:17-81
+519-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:119:25-78
+520            </intent-filter>
+521        </receiver>
+522        <receiver
+522-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:122:9-131:20
+523            android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+523-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:123:13-99
+524            android:directBootAware="false"
+524-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:124:13-44
+525            android:enabled="@bool/enable_system_alarm_service_default"
+525-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:125:13-72
+526            android:exported="false" >
+526-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:126:13-37
+527            <intent-filter>
+527-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:128:13-130:29
+528                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
+528-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:129:17-98
+528-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:129:25-95
+529            </intent-filter>
+530        </receiver>
+531        <receiver
+531-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:132:9-142:20
+532            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+532-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:133:13-78
+533            android:directBootAware="false"
+533-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:134:13-44
+534            android:enabled="true"
+534-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:135:13-35
+535            android:exported="true"
+535-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:136:13-36
+536            android:permission="android.permission.DUMP" >
+536-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:137:13-57
+537            <intent-filter>
+537-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:139:13-141:29
+538                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+538-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:140:17-88
+538-->[androidx.work:work-runtime:2.9.0] /home/koalasa/.gradle/caches/8.13/transforms/8c79cb995993d9c18f8c5dd46c681ea2/transformed/work-runtime-2.9.0/AndroidManifest.xml:140:25-85
+539            </intent-filter>
+540        </receiver>
+541
+542        <service
+542-->[androidx.core:core-remoteviews:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/ff638c953ee93a3597a160aa731d0011/transformed/jetified-core-remoteviews-1.1.0/AndroidManifest.xml:24:9-27:63
+543            android:name="androidx.core.widget.RemoteViewsCompatService"
+543-->[androidx.core:core-remoteviews:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/ff638c953ee93a3597a160aa731d0011/transformed/jetified-core-remoteviews-1.1.0/AndroidManifest.xml:25:13-73
+544            android:permission="android.permission.BIND_REMOTEVIEWS" />
+544-->[androidx.core:core-remoteviews:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/ff638c953ee93a3597a160aa731d0011/transformed/jetified-core-remoteviews-1.1.0/AndroidManifest.xml:26:13-69
+545
+546        <activity
+546-->[androidx.compose.ui:ui-tooling-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/c7e510eb8757de440a3e4c03e036a713/transformed/jetified-ui-tooling-release/AndroidManifest.xml:23:9-25:39
+547            android:name="androidx.compose.ui.tooling.PreviewActivity"
+547-->[androidx.compose.ui:ui-tooling-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/c7e510eb8757de440a3e4c03e036a713/transformed/jetified-ui-tooling-release/AndroidManifest.xml:24:13-71
+548            android:exported="true" />
+548-->[androidx.compose.ui:ui-tooling-android:1.8.2] /home/koalasa/.gradle/caches/8.13/transforms/c7e510eb8757de440a3e4c03e036a713/transformed/jetified-ui-tooling-release/AndroidManifest.xml:25:13-36
+549
+550        <service
+550-->[androidx.room:room-runtime-android:2.7.0] /home/koalasa/.gradle/caches/8.13/transforms/ecc5238fda9830aa1e3551510e6e19c0/transformed/jetified-room-runtime-release/AndroidManifest.xml:24:9-28:63
+551            android:name="androidx.room.MultiInstanceInvalidationService"
+551-->[androidx.room:room-runtime-android:2.7.0] /home/koalasa/.gradle/caches/8.13/transforms/ecc5238fda9830aa1e3551510e6e19c0/transformed/jetified-room-runtime-release/AndroidManifest.xml:25:13-74
+552            android:directBootAware="true"
+552-->[androidx.room:room-runtime-android:2.7.0] /home/koalasa/.gradle/caches/8.13/transforms/ecc5238fda9830aa1e3551510e6e19c0/transformed/jetified-room-runtime-release/AndroidManifest.xml:26:13-43
+553            android:exported="false" />
+553-->[androidx.room:room-runtime-android:2.7.0] /home/koalasa/.gradle/caches/8.13/transforms/ecc5238fda9830aa1e3551510e6e19c0/transformed/jetified-room-runtime-release/AndroidManifest.xml:27:13-37
+554
+555        <receiver
+555-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+556            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+556-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+557            android:directBootAware="false"
+557-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+558            android:enabled="true"
+558-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+559            android:exported="true"
+559-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+560            android:permission="android.permission.DUMP" >
+560-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+561            <intent-filter>
+561-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+562                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+562-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+562-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+563            </intent-filter>
+564            <intent-filter>
+564-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+565                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+565-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+565-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+566            </intent-filter>
+567            <intent-filter>
+567-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+568                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+568-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+568-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+569            </intent-filter>
+570            <intent-filter>
+570-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+571                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+571-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+571-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/6a931c894838532241f864d29f94f19e/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+572            </intent-filter>
+573        </receiver>
+574    </application>
+575
+576</manifest>

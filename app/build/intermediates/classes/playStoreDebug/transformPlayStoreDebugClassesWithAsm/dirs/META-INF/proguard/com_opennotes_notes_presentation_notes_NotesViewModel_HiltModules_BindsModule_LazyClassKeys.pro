@@ -1,1 +1,0 @@
--keep,allowobfuscation,allowshrinking class com.opennotes.notes.presentation.notes.NotesViewModel

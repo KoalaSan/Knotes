@@ -8,10 +8,8 @@ package com.opennotes.ui.theme
 
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.MaterialExpressiveTheme
-import androidx.compose.material3.Shapes
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.dynamicDarkColorScheme
 import androidx.compose.material3.dynamicLightColorScheme
@@ -31,26 +29,7 @@ import com.opennotes.ui.theme.kawaii.KawaiiLightColorScheme
 import com.opennotes.ui.theme.minimalista.MinimalistDarkColorScheme
 import com.opennotes.ui.theme.minimalista.MinimalistLightColorScheme
 
-// Formas Minimalistas: Rectas y limpias
-private val MinimalistShapes = Shapes(
-    small = RoundedCornerShape(0.dp),
-    medium = RoundedCornerShape(4.dp),
-    large = RoundedCornerShape(8.dp)
-)
-
-// Formas E-girl: Angulares y agresivas
-private val EgirlShapes = Shapes(
-    small = RoundedCornerShape(2.dp),
-    medium = RoundedCornerShape(0.dp),
-    large = RoundedCornerShape(4.dp)
-)
-
-// Formas Kawaii: Muy redondeadas y suaves
-private val KawaiiShapes = Shapes(
-    small = RoundedCornerShape(16.dp),
-    medium = RoundedCornerShape(24.dp),
-    large = RoundedCornerShape(32.dp)
-)
+// Formas y movimiento alineados con KUI v0.2.0 (kuiShapes/KuiMetrics).
 
 // AMOLED Color Scheme - preserves Material Design colors with black background
 private val AmoledColorScheme =
@@ -177,11 +156,7 @@ fun OpenNotesTheme(
             initialColorScheme
         }
 
-    val shapes = when (settings.knotesTheme) {
-        KnotesTheme.MINIMALIST -> MinimalistShapes
-        KnotesTheme.EGIRL -> EgirlShapes
-        KnotesTheme.KAWAII -> KawaiiShapes
-    }
+    val shapes = kuiShapes(settings.knotesTheme)
 
     MaterialExpressiveTheme(
         colorScheme = colorScheme,

@@ -29,6 +29,7 @@ import com.opennotes.notes.domain.usecase.NoteUseCases
 import com.opennotes.notes.domain.util.ExportResult
 import com.opennotes.notes.domain.util.ImportResult
 import com.opennotes.settings.data.repository.DataStoreRepository
+import com.opennotes.settings.domain.model.KnotesTheme
 import com.opennotes.settings.domain.model.NotesLayout
 import com.opennotes.settings.domain.model.Settings
 import com.opennotes.settings.domain.model.ThemeMode
@@ -102,6 +103,13 @@ class SettingsViewModel
 
         fun updateThemeMode(themeMode: ThemeMode) {
             val newSettings = settings.value.copy(themeMode = themeMode)
+            viewModelScope.launch {
+                dataStoreRepository.saveSettings(newSettings)
+            }
+        }
+
+        fun updateKnotesTheme(theme: KnotesTheme) {
+            val newSettings = settings.value.copy(knotesTheme = theme)
             viewModelScope.launch {
                 dataStoreRepository.saveSettings(newSettings)
             }

@@ -77,3 +77,6 @@ SHA-1:
 06:E6:FE:D1:CB:F6:22:94:98:42:E8:6A:6A:2B:0E:1D:3A:3C:71:FA
 ```
 
+
+## Atribución
+Fork de [Open Notes](https://github.com/Fandroid745/Open-notes) (GPL-3.0).

@@ -26,8 +26,8 @@
 26        android:targetSdkVersion="36" />
 27
 28    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
-28-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:23:5-77
-28-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:23:22-74
+28-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:23:5-77
+28-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:23:22-74
 29    <uses-permission android:name="android.permission.USE_BIOMETRIC" /> <!-- suppress DeprecatedClassUsageInspection -->
 29-->[androidx.biometric:biometric:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/3213add6fae1622f4b9a4d5d521d089a/transformed/biometric-1.1.0/AndroidManifest.xml:24:5-72
 29-->[androidx.biometric:biometric:1.1.0] /home/koalasa/.gradle/caches/8.13/transforms/3213add6fae1622f4b9a4d5d521d089a/transformed/biometric-1.1.0/AndroidManifest.xml:24:22-69
@@ -59,687 +59,687 @@
 40-->[androidx.core:core:1.16.0] /home/koalasa/.gradle/caches/8.13/transforms/09502f63f170e58bb02e5478159d8d13/transformed/core-1.16.0/AndroidManifest.xml:26:22-94
 41
 42    <application
-42-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:25:5-386:19
+42-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:25:5-386:19
 43        android:name="com.opennotes.OpenNotes"
-43-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:26:9-34
+43-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:26:9-34
 44        android:allowBackup="false"
-44-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:27:9-36
+44-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:27:9-36
 45        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
 45-->[androidx.core:core:1.16.0] /home/koalasa/.gradle/caches/8.13/transforms/09502f63f170e58bb02e5478159d8d13/transformed/core-1.16.0/AndroidManifest.xml:28:18-86
 46        android:debuggable="true"
 47        android:enableOnBackInvokedCallback="true"
-47-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:32:9-51
+47-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:32:9-51
 48        android:extractNativeLibs="false"
 49        android:icon="@mipmap/ic_launcher"
-49-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:28:9-43
+49-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:28:9-43
 50        android:label="@string/app_name"
-50-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:29:9-41
+50-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:29:9-41
 51        android:localeConfig="@xml/_generated_res_locale_config"
 52        android:roundIcon="@mipmap/ic_launcher_round"
-52-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:30:9-54
+52-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:30:9-54
 53        android:supportsRtl="true" >
-53-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:31:9-35
+53-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:31:9-35
 54        <service
-54-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:35:9-42:19
+54-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:35:9-42:19
 55            android:name="androidx.appcompat.app.AppLocalesMetadataHolderService"
-55-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:36:13-82
+55-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:36:13-82
 56            android:enabled="false"
-56-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:37:13-36
+56-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:37:13-36
 57            android:exported="false" >
-57-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:38:13-37
+57-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:38:13-37
 58            <meta-data
-58-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:39:13-41:40
+58-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:39:13-41:40
 59                android:name="autoStoreLocales"
-59-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:40:17-48
+59-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:40:17-48
 60                android:value="true" />
-60-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:41:17-37
+60-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:41:17-37
 61        </service>
 62
 63        <activity
-63-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:44:9-56:20
+63-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:44:9-56:20
 64            android:name="com.opennotes.notes.presentation.MainActivity"
-64-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:45:13-73
+64-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:45:13-73
 65            android:exported="true"
-65-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:46:13-36
+65-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:46:13-36
 66            android:label="@string/app_name"
-66-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:47:13-45
+66-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:47:13-45
 67            android:theme="@style/Theme.OpenNotes"
-67-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:48:13-51
+67-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:48:13-51
 68            android:windowSoftInputMode="adjustResize" >
-68-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:49:13-55
+68-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:49:13-55
 69            <intent-filter>
-69-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:50:13-55:29
+69-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:50:13-55:29
 70                <action android:name="android.intent.action.VIEW" />
-70-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:51:17-69
-70-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:51:25-66
+70-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:51:17-69
+70-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:51:25-66
 71
 72                <category android:name="android.intent.category.DEFAULT" />
-72-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:52:17-76
-72-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:52:27-73
+72-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:52:17-76
+72-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:52:27-73
 73                <category android:name="android.intent.category.BROWSABLE" />
-73-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:53:17-78
-73-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:53:27-75
+73-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:53:17-78
+73-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:53:27-75
 74
 75                <data
-75-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:54:17-72
+75-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:54:17-72
 76                    android:host="note"
-76-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:54:50-69
+76-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:54:50-69
 77                    android:scheme="opennotes" />
-77-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:54:23-49
+77-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:54:23-49
 78            </intent-filter>
 79        </activity>
 80
 81        <activity-alias
-81-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:373:9-384:26
+81-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:373:9-384:26
 82            android:name="com.opennotes.featureNode.presentation.MainActivityBlack"
-82-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:374:13-84
+82-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:374:13-84
 83            android:enabled="false"
-83-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:375:13-36
+83-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:375:13-36
 84            android:exported="true"
-84-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:376:13-36
+84-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:376:13-36
 85            android:icon="@mipmap/ic_launcher_black"
-85-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:377:13-53
+85-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:377:13-53
 86            android:roundIcon="@mipmap/ic_launcher_black_round"
-86-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:378:13-64
+86-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:378:13-64
 87            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
-87-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:379:13-83
+87-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:379:13-83
 88            <intent-filter>
-88-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+88-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:65:13-68:29
 89                <action android:name="android.intent.action.MAIN" />
-89-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
-89-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+89-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:17-69
+89-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:25-66
 90
 91                <category android:name="android.intent.category.LAUNCHER" />
-91-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
-91-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+91-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:17-77
+91-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:27-74
 92            </intent-filter>
 93        </activity-alias>
 94        <activity-alias
-94-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:361:9-372:26
+94-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:361:9-372:26
 95            android:name="com.opennotes.featureNode.presentation.MainActivityBlueGrey"
-95-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:362:13-87
+95-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:362:13-87
 96            android:enabled="false"
-96-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:363:13-36
+96-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:363:13-36
 97            android:exported="true"
-97-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:364:13-36
+97-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:364:13-36
 98            android:icon="@mipmap/ic_launcher_blue_grey"
-98-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:365:13-57
+98-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:365:13-57
 99            android:roundIcon="@mipmap/ic_launcher_blue_grey_round"
-99-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:366:13-68
+99-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:366:13-68
 100            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
-100-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:367:13-83
+100-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:367:13-83
 101            <intent-filter>
-101-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+101-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:65:13-68:29
 102                <action android:name="android.intent.action.MAIN" />
-102-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
-102-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+102-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:17-69
+102-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:25-66
 103
 104                <category android:name="android.intent.category.LAUNCHER" />
-104-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
-104-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+104-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:17-77
+104-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:27-74
 105            </intent-filter>
 106        </activity-alias>
 107        <activity-alias
-107-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:348:9-359:26
+107-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:348:9-359:26
 108            android:name="com.opennotes.featureNode.presentation.MainActivityGrey"
-108-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:349:13-83
+108-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:349:13-83
 109            android:enabled="false"
-109-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:350:13-36
+109-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:350:13-36
 110            android:exported="true"
-110-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:351:13-36
+110-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:351:13-36
 111            android:icon="@mipmap/ic_launcher_grey"
-111-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:352:13-52
+111-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:352:13-52
 112            android:roundIcon="@mipmap/ic_launcher_grey_round"
-112-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:353:13-63
+112-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:353:13-63
 113            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
-113-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:354:13-83
+113-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:354:13-83
 114            <intent-filter>
-114-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+114-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:65:13-68:29
 115                <action android:name="android.intent.action.MAIN" />
-115-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
-115-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+115-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:17-69
+115-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:25-66
 116
 117                <category android:name="android.intent.category.LAUNCHER" />
-117-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
-117-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+117-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:17-77
+117-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:27-74
 118            </intent-filter>
 119        </activity-alias>
 120        <activity-alias
-120-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:335:9-346:26
+120-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:335:9-346:26
 121            android:name="com.opennotes.featureNode.presentation.MainActivityBrown"
-121-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:336:13-84
+121-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:336:13-84
 122            android:enabled="false"
-122-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:337:13-36
+122-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:337:13-36
 123            android:exported="true"
-123-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:338:13-36
+123-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:338:13-36
 124            android:icon="@mipmap/ic_launcher_brown"
-124-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:339:13-53
+124-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:339:13-53
 125            android:roundIcon="@mipmap/ic_launcher_brown_round"
-125-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:340:13-64
+125-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:340:13-64
 126            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
-126-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:341:13-83
+126-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:341:13-83
 127            <intent-filter>
-127-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+127-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:65:13-68:29
 128                <action android:name="android.intent.action.MAIN" />
-128-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
-128-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+128-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:17-69
+128-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:25-66
 129
 130                <category android:name="android.intent.category.LAUNCHER" />
-130-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
-130-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+130-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:17-77
+130-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:27-74
 131            </intent-filter>
 132        </activity-alias>
 133        <activity-alias
-133-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:322:9-333:26
+133-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:322:9-333:26
 134            android:name="com.opennotes.featureNode.presentation.MainActivityDeepOrange"
-134-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:323:13-89
+134-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:323:13-89
 135            android:enabled="false"
-135-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:324:13-36
+135-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:324:13-36
 136            android:exported="true"
-136-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:325:13-36
+136-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:325:13-36
 137            android:icon="@mipmap/ic_launcher_deep_orange"
-137-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:326:13-59
+137-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:326:13-59
 138            android:roundIcon="@mipmap/ic_launcher_deep_orange_round"
-138-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:327:13-70
+138-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:327:13-70
 139            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
-139-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:328:13-83
+139-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:328:13-83
 140            <intent-filter>
-140-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+140-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:65:13-68:29
 141                <action android:name="android.intent.action.MAIN" />
-141-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
-141-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+141-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:17-69
+141-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:25-66
 142
 143                <category android:name="android.intent.category.LAUNCHER" />
-143-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
-143-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+143-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:17-77
+143-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:27-74
 144            </intent-filter>
 145        </activity-alias>
 146        <activity-alias
-146-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:309:9-320:26
+146-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:309:9-320:26
 147            android:name="com.opennotes.featureNode.presentation.MainActivityOrange"
-147-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:310:13-85
+147-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:310:13-85
 148            android:enabled="false"
-148-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:311:13-36
+148-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:311:13-36
 149            android:exported="true"
-149-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:312:13-36
+149-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:312:13-36
 150            android:icon="@mipmap/ic_launcher_orange"
-150-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:313:13-54
+150-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:313:13-54
 151            android:roundIcon="@mipmap/ic_launcher_orange_round"
-151-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:314:13-65
+151-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:314:13-65
 152            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
-152-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:315:13-83
+152-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:315:13-83
 153            <intent-filter>
-153-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+153-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:65:13-68:29
 154                <action android:name="android.intent.action.MAIN" />
-154-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
-154-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+154-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:17-69
+154-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:25-66
 155
 156                <category android:name="android.intent.category.LAUNCHER" />
-156-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
-156-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+156-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:17-77
+156-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:27-74
 157            </intent-filter>
 158        </activity-alias>
 159        <activity-alias
-159-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:296:9-307:26
+159-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:296:9-307:26
 160            android:name="com.opennotes.featureNode.presentation.MainActivityAmber"
-160-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:297:13-84
+160-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:297:13-84
 161            android:enabled="false"
-161-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:298:13-36
+161-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:298:13-36
 162            android:exported="true"
-162-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:299:13-36
+162-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:299:13-36
 163            android:icon="@mipmap/ic_launcher_amber"
-163-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:300:13-53
+163-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:300:13-53
 164            android:roundIcon="@mipmap/ic_launcher_amber_round"
-164-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:301:13-64
+164-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:301:13-64
 165            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
-165-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:302:13-83
+165-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:302:13-83
 166            <intent-filter>
-166-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+166-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:65:13-68:29
 167                <action android:name="android.intent.action.MAIN" />
-167-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
-167-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+167-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:17-69
+167-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:25-66
 168
 169                <category android:name="android.intent.category.LAUNCHER" />
-169-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
-169-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+169-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:17-77
+169-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:27-74
 170            </intent-filter>
 171        </activity-alias>
 172        <activity-alias
-172-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:283:9-294:26
+172-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:283:9-294:26
 173            android:name="com.opennotes.featureNode.presentation.MainActivityYellow"
-173-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:284:13-85
+173-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:284:13-85
 174            android:enabled="false"
-174-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:285:13-36
+174-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:285:13-36
 175            android:exported="true"
-175-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:286:13-36
+175-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:286:13-36
 176            android:icon="@mipmap/ic_launcher_yellow"
-176-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:287:13-54
+176-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:287:13-54
 177            android:roundIcon="@mipmap/ic_launcher_yellow_round"
-177-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:288:13-65
+177-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:288:13-65
 178            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
-178-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:289:13-83
+178-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:289:13-83
 179            <intent-filter>
-179-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+179-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:65:13-68:29
 180                <action android:name="android.intent.action.MAIN" />
-180-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
-180-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+180-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:17-69
+180-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:25-66
 181
 182                <category android:name="android.intent.category.LAUNCHER" />
-182-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
-182-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+182-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:17-77
+182-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:27-74
 183            </intent-filter>
 184        </activity-alias>
 185        <activity-alias
-185-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:270:9-281:26
+185-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:270:9-281:26
 186            android:name="com.opennotes.featureNode.presentation.MainActivityLime"
-186-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:271:13-83
+186-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:271:13-83
 187            android:enabled="false"
-187-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:272:13-36
+187-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:272:13-36
 188            android:exported="true"
-188-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:273:13-36
+188-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:273:13-36
 189            android:icon="@mipmap/ic_launcher_lime"
-189-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:274:13-52
+189-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:274:13-52
 190            android:roundIcon="@mipmap/ic_launcher_lime_round"
-190-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:275:13-63
+190-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:275:13-63
 191            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
-191-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:276:13-83
+191-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:276:13-83
 192            <intent-filter>
-192-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+192-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:65:13-68:29
 193                <action android:name="android.intent.action.MAIN" />
-193-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
-193-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+193-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:17-69
+193-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:25-66
 194
 195                <category android:name="android.intent.category.LAUNCHER" />
-195-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
-195-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+195-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:17-77
+195-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:27-74
 196            </intent-filter>
 197        </activity-alias>
 198        <activity-alias
-198-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:257:9-268:26
+198-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:257:9-268:26
 199            android:name="com.opennotes.featureNode.presentation.MainActivityLightGreen"
-199-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:258:13-89
+199-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:258:13-89
 200            android:enabled="false"
-200-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:259:13-36
+200-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:259:13-36
 201            android:exported="true"
-201-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:260:13-36
+201-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:260:13-36
 202            android:icon="@mipmap/ic_launcher_light_green"
-202-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:261:13-59
+202-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:261:13-59
 203            android:roundIcon="@mipmap/ic_launcher_light_green_round"
-203-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:262:13-70
+203-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:262:13-70
 204            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
-204-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:263:13-83
+204-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:263:13-83
 205            <intent-filter>
-205-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+205-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:65:13-68:29
 206                <action android:name="android.intent.action.MAIN" />
-206-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
-206-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+206-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:17-69
+206-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:25-66
 207
 208                <category android:name="android.intent.category.LAUNCHER" />
-208-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
-208-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+208-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:17-77
+208-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:27-74
 209            </intent-filter>
 210        </activity-alias>
 211        <activity-alias
-211-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:244:9-255:26
+211-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:244:9-255:26
 212            android:name="com.opennotes.featureNode.presentation.MainActivityGreen"
-212-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:245:13-84
+212-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:245:13-84
 213            android:enabled="false"
-213-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:246:13-36
+213-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:246:13-36
 214            android:exported="true"
-214-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:247:13-36
+214-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:247:13-36
 215            android:icon="@mipmap/ic_launcher_green"
-215-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:248:13-53
+215-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:248:13-53
 216            android:roundIcon="@mipmap/ic_launcher_green_round"
-216-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:249:13-64
+216-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:249:13-64
 217            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
-217-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:250:13-83
+217-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:250:13-83
 218            <intent-filter>
-218-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+218-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:65:13-68:29
 219                <action android:name="android.intent.action.MAIN" />
-219-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
-219-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+219-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:17-69
+219-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:25-66
 220
 221                <category android:name="android.intent.category.LAUNCHER" />
-221-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
-221-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+221-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:17-77
+221-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:27-74
 222            </intent-filter>
 223        </activity-alias>
 224        <activity-alias
-224-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:231:9-242:26
+224-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:231:9-242:26
 225            android:name="com.opennotes.featureNode.presentation.MainActivityTeal"
-225-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:232:13-83
+225-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:232:13-83
 226            android:enabled="false"
-226-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:233:13-36
+226-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:233:13-36
 227            android:exported="true"
-227-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:234:13-36
+227-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:234:13-36
 228            android:icon="@mipmap/ic_launcher_teal"
-228-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:235:13-52
+228-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:235:13-52
 229            android:roundIcon="@mipmap/ic_launcher_teal_round"
-229-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:236:13-63
+229-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:236:13-63
 230            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
-230-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:237:13-83
+230-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:237:13-83
 231            <intent-filter>
-231-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+231-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:65:13-68:29
 232                <action android:name="android.intent.action.MAIN" />
-232-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
-232-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+232-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:17-69
+232-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:25-66
 233
 234                <category android:name="android.intent.category.LAUNCHER" />
-234-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
-234-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+234-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:17-77
+234-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:27-74
 235            </intent-filter>
 236        </activity-alias>
 237        <activity-alias
-237-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:218:9-229:26
+237-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:218:9-229:26
 238            android:name="com.opennotes.featureNode.presentation.MainActivityCyan"
-238-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:219:13-83
+238-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:219:13-83
 239            android:enabled="false"
-239-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:220:13-36
+239-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:220:13-36
 240            android:exported="true"
-240-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:221:13-36
+240-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:221:13-36
 241            android:icon="@mipmap/ic_launcher_cyan"
-241-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:222:13-52
+241-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:222:13-52
 242            android:roundIcon="@mipmap/ic_launcher_cyan_round"
-242-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:223:13-63
+242-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:223:13-63
 243            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
-243-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:224:13-83
+243-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:224:13-83
 244            <intent-filter>
-244-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+244-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:65:13-68:29
 245                <action android:name="android.intent.action.MAIN" />
-245-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
-245-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+245-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:17-69
+245-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:25-66
 246
 247                <category android:name="android.intent.category.LAUNCHER" />
-247-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
-247-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+247-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:17-77
+247-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:27-74
 248            </intent-filter>
 249        </activity-alias>
 250        <activity-alias
-250-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:205:9-216:26
+250-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:205:9-216:26
 251            android:name="com.opennotes.featureNode.presentation.MainActivityLightBlue"
-251-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:206:13-88
+251-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:206:13-88
 252            android:enabled="false"
-252-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:207:13-36
+252-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:207:13-36
 253            android:exported="true"
-253-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:208:13-36
+253-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:208:13-36
 254            android:icon="@mipmap/ic_launcher_light_blue"
-254-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:209:13-58
+254-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:209:13-58
 255            android:roundIcon="@mipmap/ic_launcher_light_blue_round"
-255-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:210:13-69
+255-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:210:13-69
 256            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
-256-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:211:13-83
+256-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:211:13-83
 257            <intent-filter>
-257-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+257-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:65:13-68:29
 258                <action android:name="android.intent.action.MAIN" />
-258-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
-258-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+258-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:17-69
+258-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:25-66
 259
 260                <category android:name="android.intent.category.LAUNCHER" />
-260-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
-260-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+260-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:17-77
+260-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:27-74
 261            </intent-filter>
 262        </activity-alias>
 263        <activity-alias
-263-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:192:9-203:26
+263-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:192:9-203:26
 264            android:name="com.opennotes.featureNode.presentation.MainActivityBlue"
-264-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:193:13-83
+264-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:193:13-83
 265            android:enabled="false"
-265-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:194:13-36
+265-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:194:13-36
 266            android:exported="true"
-266-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:195:13-36
+266-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:195:13-36
 267            android:icon="@mipmap/ic_launcher_blue"
-267-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:196:13-52
+267-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:196:13-52
 268            android:roundIcon="@mipmap/ic_launcher_blue_round"
-268-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:197:13-63
+268-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:197:13-63
 269            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
-269-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:198:13-83
+269-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:198:13-83
 270            <intent-filter>
-270-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+270-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:65:13-68:29
 271                <action android:name="android.intent.action.MAIN" />
-271-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
-271-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+271-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:17-69
+271-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:25-66
 272
 273                <category android:name="android.intent.category.LAUNCHER" />
-273-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
-273-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+273-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:17-77
+273-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:27-74
 274            </intent-filter>
 275        </activity-alias>
 276        <activity-alias
-276-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:179:9-190:26
+276-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:179:9-190:26
 277            android:name="com.opennotes.featureNode.presentation.MainActivityIndigo"
-277-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:180:13-85
+277-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:180:13-85
 278            android:enabled="false"
-278-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:181:13-36
+278-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:181:13-36
 279            android:exported="true"
-279-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:182:13-36
+279-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:182:13-36
 280            android:icon="@mipmap/ic_launcher_indigo"
-280-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:183:13-54
+280-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:183:13-54
 281            android:roundIcon="@mipmap/ic_launcher_indigo_round"
-281-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:184:13-65
+281-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:184:13-65
 282            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
-282-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:185:13-83
+282-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:185:13-83
 283            <intent-filter>
-283-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+283-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:65:13-68:29
 284                <action android:name="android.intent.action.MAIN" />
-284-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
-284-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+284-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:17-69
+284-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:25-66
 285
 286                <category android:name="android.intent.category.LAUNCHER" />
-286-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
-286-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+286-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:17-77
+286-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:27-74
 287            </intent-filter>
 288        </activity-alias>
 289        <activity-alias
-289-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:166:9-177:26
+289-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:166:9-177:26
 290            android:name="com.opennotes.featureNode.presentation.MainActivityDeepPurple"
-290-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:167:13-89
+290-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:167:13-89
 291            android:enabled="false"
-291-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:168:13-36
+291-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:168:13-36
 292            android:exported="true"
-292-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:169:13-36
+292-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:169:13-36
 293            android:icon="@mipmap/ic_launcher_deep_purple"
-293-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:170:13-59
+293-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:170:13-59
 294            android:roundIcon="@mipmap/ic_launcher_deep_purple_round"
-294-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:171:13-70
+294-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:171:13-70
 295            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
-295-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:172:13-83
+295-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:172:13-83
 296            <intent-filter>
-296-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+296-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:65:13-68:29
 297                <action android:name="android.intent.action.MAIN" />
-297-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
-297-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+297-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:17-69
+297-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:25-66
 298
 299                <category android:name="android.intent.category.LAUNCHER" />
-299-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
-299-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+299-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:17-77
+299-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:27-74
 300            </intent-filter>
 301        </activity-alias>
 302        <activity-alias
-302-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:153:9-164:26
+302-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:153:9-164:26
 303            android:name="com.opennotes.featureNode.presentation.MainActivityPurple"
-303-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:154:13-85
+303-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:154:13-85
 304            android:enabled="false"
-304-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:155:13-36
+304-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:155:13-36
 305            android:exported="true"
-305-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:156:13-36
+305-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:156:13-36
 306            android:icon="@mipmap/ic_launcher_purple"
-306-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:157:13-54
+306-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:157:13-54
 307            android:roundIcon="@mipmap/ic_launcher_purple_round"
-307-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:158:13-65
+307-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:158:13-65
 308            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
-308-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:159:13-83
+308-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:159:13-83
 309            <intent-filter>
-309-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+309-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:65:13-68:29
 310                <action android:name="android.intent.action.MAIN" />
-310-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
-310-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+310-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:17-69
+310-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:25-66
 311
 312                <category android:name="android.intent.category.LAUNCHER" />
-312-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
-312-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+312-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:17-77
+312-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:27-74
 313            </intent-filter>
 314        </activity-alias>
 315        <activity-alias
-315-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:140:9-151:26
+315-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:140:9-151:26
 316            android:name="com.opennotes.featureNode.presentation.MainActivityPink"
-316-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:141:13-83
+316-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:141:13-83
 317            android:enabled="false"
-317-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:142:13-36
+317-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:142:13-36
 318            android:exported="true"
-318-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:143:13-36
+318-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:143:13-36
 319            android:icon="@mipmap/ic_launcher_pink"
-319-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:144:13-52
+319-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:144:13-52
 320            android:roundIcon="@mipmap/ic_launcher_pink_round"
-320-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:145:13-63
+320-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:145:13-63
 321            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
-321-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:146:13-83
+321-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:146:13-83
 322            <intent-filter>
-322-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+322-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:65:13-68:29
 323                <action android:name="android.intent.action.MAIN" />
-323-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
-323-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+323-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:17-69
+323-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:25-66
 324
 325                <category android:name="android.intent.category.LAUNCHER" />
-325-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
-325-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+325-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:17-77
+325-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:27-74
 326            </intent-filter>
 327        </activity-alias>
 328        <activity-alias
-328-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:127:9-138:26
+328-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:127:9-138:26
 329            android:name="com.opennotes.featureNode.presentation.MainActivityRed"
-329-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:128:13-82
+329-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:128:13-82
 330            android:enabled="false"
-330-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:129:13-36
+330-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:129:13-36
 331            android:exported="true"
-331-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:130:13-36
+331-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:130:13-36
 332            android:icon="@mipmap/ic_launcher_red"
-332-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:131:13-51
+332-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:131:13-51
 333            android:roundIcon="@mipmap/ic_launcher_red_round"
-333-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:132:13-62
+333-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:132:13-62
 334            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
-334-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:133:13-83
+334-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:133:13-83
 335            <intent-filter>
-335-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+335-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:65:13-68:29
 336                <action android:name="android.intent.action.MAIN" />
-336-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
-336-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+336-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:17-69
+336-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:25-66
 337
 338                <category android:name="android.intent.category.LAUNCHER" />
-338-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
-338-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+338-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:17-77
+338-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:27-74
 339            </intent-filter>
 340        </activity-alias>
 341        <activity-alias
-341-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:58:9-69:26
+341-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:58:9-69:26
 342            android:name="com.opennotes.featureNode.presentation.MainActivityDefault"
-342-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:59:13-86
+342-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:59:13-86
 343            android:enabled="true"
-343-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:60:13-35
+343-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:60:13-35
 344            android:exported="true"
-344-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:61:13-36
+344-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:61:13-36
 345            android:icon="@mipmap/ic_launcher"
-345-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:62:13-47
+345-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:62:13-47
 346            android:roundIcon="@mipmap/ic_launcher_round"
-346-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:63:13-58
+346-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:63:13-58
 347            android:targetActivity="com.opennotes.notes.presentation.MainActivity" >
-347-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:64:13-83
+347-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:64:13-83
 348            <intent-filter>
-348-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:65:13-68:29
+348-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:65:13-68:29
 349                <action android:name="android.intent.action.MAIN" />
-349-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:17-69
-349-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:66:25-66
+349-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:17-69
+349-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:66:25-66
 350
 351                <category android:name="android.intent.category.LAUNCHER" />
-351-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:17-77
-351-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:67:27-74
+351-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:17-77
+351-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:67:27-74
 352            </intent-filter>
 353        </activity-alias>
 354
 355        <activity
-355-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:71:9-78:20
+355-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:71:9-78:20
 356            android:name="com.opennotes.widget.NotesWidgetConfigActivity"
-356-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:72:13-61
+356-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:72:13-61
 357            android:exported="true"
-357-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:73:13-36
+357-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:73:13-36
 358            android:theme="@style/Theme.OpenNotes" >
-358-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:74:13-51
+358-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:74:13-51
 359            <intent-filter>
-359-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:75:13-77:29
+359-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:75:13-77:29
 360                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
-360-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:76:17-87
-360-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:76:25-84
+360-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:76:17-87
+360-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:76:25-84
 361            </intent-filter>
 362        </activity>
 363
 364        <provider
 365            android:name="androidx.core.content.FileProvider"
-365-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:81:13-62
+365-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:81:13-62
 366            android:authorities="com.opennotes.play.fileprovider"
-366-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:82:13-64
+366-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:82:13-64
 367            android:exported="false"
-367-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:83:13-37
+367-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:83:13-37
 368            android:grantUriPermissions="true" >
-368-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:84:13-47
+368-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:84:13-47
 369            <meta-data
-369-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:85:13-87:58
+369-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:85:13-87:58
 370                android:name="android.support.FILE_PROVIDER_PATHS"
-370-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:86:17-67
+370-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:86:17-67
 371                android:resource="@xml/provider_paths" />
-371-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:87:17-55
+371-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:87:17-55
 372        </provider>
 373
 374        <receiver
-374-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:90:9-100:20
+374-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:90:9-100:20
 375            android:name="com.opennotes.widget.NotesWidgetReceiver"
-375-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:91:13-55
+375-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:91:13-55
 376            android:exported="true"
-376-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:93:13-36
+376-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:93:13-36
 377            android:label="Notes" >
-377-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:92:13-34
+377-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:92:13-34
 378            <intent-filter>
-378-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:94:13-96:29
+378-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:94:13-96:29
 379                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
-379-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:95:17-84
-379-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:95:25-81
+379-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:95:17-84
+379-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:95:25-81
 380            </intent-filter>
 381
 382            <meta-data
-382-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:97:13-99:61
+382-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:97:13-99:61
 383                android:name="android.appwidget.provider"
-383-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:98:17-58
+383-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:98:17-58
 384                android:resource="@xml/notes_widget_info" />
-384-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:99:17-58
+384-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:99:17-58
 385        </receiver>
 386        <receiver
-386-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:102:9-112:20
+386-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:102:9-112:20
 387            android:name="com.opennotes.widget.AddNoteReceiver"
-387-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:103:13-51
+387-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:103:13-51
 388            android:exported="true"
-388-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:105:13-36
+388-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:105:13-36
 389            android:label="Add Note" >
-389-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:104:13-37
+389-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:104:13-37
 390            <intent-filter>
-390-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:94:13-96:29
+390-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:94:13-96:29
 391                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
-391-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:95:17-84
-391-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:95:25-81
+391-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:95:17-84
+391-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:95:25-81
 392            </intent-filter>
 393
 394            <meta-data
-394-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:97:13-99:61
+394-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:97:13-99:61
 395                android:name="android.appwidget.provider"
-395-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:98:17-58
+395-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:98:17-58
 396                android:resource="@xml/add_note_widget_info" />
-396-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:99:17-58
+396-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:99:17-58
 397        </receiver>
 398
 399        <provider
 400            android:name="androidx.startup.InitializationProvider"
-400-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:115:13-67
+400-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:115:13-67
 401            android:authorities="com.opennotes.play.androidx-startup"
-401-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:116:13-68
+401-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:116:13-68
 402            android:exported="false" >
-402-->/home/koalasa/Knotes_Work/base/upstream/app/src/main/AndroidManifest.xml:117:13-37
+402-->/home/koalasa/Knotes_Repository/app/src/main/AndroidManifest.xml:117:13-37
 403            <meta-data
 403-->[androidx.emoji2:emoji2:1.4.0] /home/koalasa/.gradle/caches/8.13/transforms/801b988a6d4a5f8ed1676968eb982e9c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
 404                android:name="androidx.emoji2.text.EmojiCompatInitializer"

@@ -1,19 +1,7 @@
 /*
- *
- *  *  Copyright (c) 2026 Dhanush Sugganahalli <dhanush41230@gmail.com>
- *  *
- *  *  This program is free software; you can redistribute it and/or modify it under
- *  *  the terms of the GNU General Public License as published by the Free Software
- *  *  Foundation; either version 3 of the License, or (at your option) any later
- *  *  version.
- *  *
- *  *  This program is distributed in the hope that it will be useful, but WITHOUT ANY
- *  *  WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
- *  *  PARTICULAR PURPOSE. See the GNU General Public License for more details.
- *  *
- *  *  You should have received a copy of the GNU General Public License along with
- *  *  this program.  If not, see <http://www.gnu.org/licenses/>.
- *
+ * Copyright (c) 2026 Dhanush Sugganahalli <dhanush41230@gmail.com>
+ * Copyright (c) 2026 Knotes Team
+ * Licensed under GPL-3.0
  */
 
 package com.opennotes.ui.theme
@@ -30,8 +18,15 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import com.materialkolor.dynamicColorScheme
+import com.opennotes.settings.domain.model.KnotesTheme
 import com.opennotes.settings.domain.model.Settings
 import com.opennotes.settings.domain.model.ThemeMode
+import com.opennotes.ui.theme.egirl.EgirlDarkColorScheme
+import com.opennotes.ui.theme.egirl.EgirlLightColorScheme
+import com.opennotes.ui.theme.kawaii.KawaiiDarkColorScheme
+import com.opennotes.ui.theme.kawaii.KawaiiLightColorScheme
+import com.opennotes.ui.theme.minimalista.MinimalistDarkColorScheme
+import com.opennotes.ui.theme.minimalista.MinimalistLightColorScheme
 
 // AMOLED Color Scheme - preserves Material Design colors with black background
 private val AmoledColorScheme =
@@ -120,7 +115,7 @@ fun OpenNotesTheme(
                         dynamicLightColorScheme(context)
                     }
 
-                // Override secondaryContainer to prevent unexpected OEM Monet colors (e.g., pink on green wallpaper)
+                // Override secondaryContainer to prevent unexpected OEM Monet colors
                 scheme.copy(
                     secondaryContainer = scheme.primaryContainer,
                     onSecondaryContainer = scheme.onPrimaryContainer,
@@ -131,12 +126,12 @@ fun OpenNotesTheme(
                 val seedColor = Color(settings.colorScheme)
                 dynamicColorScheme(seedColor, isDark = isDarkTheme, isAmoled = isDarkTheme && settings.blackTheme)
             }
-            // Fallback
+            // Preset Knotes themes (Minimalist, E-girl, Kawaii)
             else -> {
-                when {
-                    isDarkTheme && settings.blackTheme -> AmoledColorScheme
-                    isDarkTheme -> DarkColorScheme
-                    else -> LightColorScheme
+                when (settings.knotesTheme) {
+                    KnotesTheme.MINIMALIST -> if (isDarkTheme) MinimalistDarkColorScheme else MinimalistLightColorScheme
+                    KnotesTheme.EGIRL -> if (isDarkTheme) EgirlDarkColorScheme else EgirlLightColorScheme
+                    KnotesTheme.KAWAII -> if (isDarkTheme) KawaiiDarkColorScheme else KawaiiLightColorScheme
                 }
             }
         }

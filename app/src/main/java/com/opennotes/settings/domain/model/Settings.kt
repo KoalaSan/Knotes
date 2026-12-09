@@ -21,6 +21,12 @@ package com.opennotes.settings.domain.model
 
 import com.opennotes.notes.domain.model.AppIcon
 
+enum class KnotesTheme {
+    MINIMALIST,
+    EGIRL,
+    KAWAII,
+}
+
 enum class ThemeMode {
     SYSTEM,
     LIGHT,
@@ -32,8 +38,17 @@ enum class NotesLayout {
     COLUMN,
 }
 
+enum class AppTheme {
+    DEFAULT,
+    MINIMALISTA,
+    EGIRL,
+    KAWAII,
+}
+
 data class Settings(
     val themeMode: ThemeMode = ThemeMode.SYSTEM,
+    val appTheme: AppTheme = AppTheme.DEFAULT,
+    val knotesTheme: KnotesTheme = KnotesTheme.MINIMALIST,
     val appIcon: AppIcon = AppIcon.DEFAULT,
     val blackTheme: Boolean = false,
     val biometricLock: Boolean = false,

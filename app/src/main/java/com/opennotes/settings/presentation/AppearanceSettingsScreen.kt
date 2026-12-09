@@ -107,6 +107,15 @@ fun AppearanceSettingsScreen(
             verticalArrangement = Arrangement.spacedBy(2.dp),
         ) {
             item {
+                KnotesThemePicker(
+                    currentTheme = settings.knotesTheme,
+                    onThemeSelected = { viewModel.updateKnotesTheme(it) },
+                )
+            }
+            item {
+                HorizontalDivider(color = MaterialTheme.colorScheme.surfaceVariant)
+            }
+            item {
                 ThemePicker(
                     currentTheme = settings.themeMode,
                     onThemeSelected = { viewModel.updateThemeMode(it) },

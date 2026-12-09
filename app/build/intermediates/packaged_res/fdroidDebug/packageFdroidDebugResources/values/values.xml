@@ -96,6 +96,8 @@
     <string name="interval_label">Interval</string>
     <string name="invalid_hex_code">Invalid hex code</string>
     <string name="keyboard_mode_desc">Switch to keyboard</string>
+    <string name="knotes_theme_subtitle">Choose your style</string>
+    <string name="knotes_theme_title">Interface Theme</string>
     <string name="language_default">System Default</string>
     <string name="language_en">English</string>
     <string name="language_es">Spanish</string>
@@ -173,7 +175,10 @@
     <string name="switch_off">Off</string>
     <string name="switch_on">On</string>
     <string name="theme_dark">Dark</string>
+    <string name="theme_egirl">E-girl</string>
+    <string name="theme_kawaii">Kawaii</string>
     <string name="theme_light">Light</string>
+    <string name="theme_minimalist">Minimalist</string>
     <string name="theme_system">System</string>
     <string name="theme_title">Theme</string>
     <string name="title_label">Title</string>

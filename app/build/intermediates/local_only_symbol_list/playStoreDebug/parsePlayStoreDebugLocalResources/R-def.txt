@@ -144,6 +144,8 @@ string import_notes_title
 string interval_label
 string invalid_hex_code
 string keyboard_mode_desc
+string knotes_theme_subtitle
+string knotes_theme_title
 string language_default
 string language_en
 string language_es
@@ -221,7 +223,10 @@ string support_github_sponsors
 string switch_off
 string switch_on
 string theme_dark
+string theme_egirl
+string theme_kawaii
 string theme_light
+string theme_minimalist
 string theme_system
 string theme_title
 string title_label

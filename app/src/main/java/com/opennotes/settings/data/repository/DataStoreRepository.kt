@@ -26,6 +26,7 @@ import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.emptyPreferences
 import androidx.datastore.preferences.core.stringPreferencesKey
 import com.opennotes.notes.domain.model.AppIcon
+import com.opennotes.settings.domain.model.KnotesTheme
 import com.opennotes.settings.domain.model.NotesLayout
 import com.opennotes.settings.domain.model.Settings
 import com.opennotes.settings.domain.model.ThemeMode
@@ -46,6 +47,8 @@ class DataStoreRepository
         companion object {
             // New theme settings
             private val THEME_MODE = stringPreferencesKey("theme_mode")
+            private val KNOTES_THEME = stringPreferencesKey("knotes_theme")
+            private val APP_THEME = stringPreferencesKey("app_theme")
             private val APP_ICON = stringPreferencesKey("app_icon")
             private val BLACK_THEME = booleanPreferencesKey("black_theme")
 
@@ -69,6 +72,7 @@ class DataStoreRepository
         suspend fun saveSettings(settings: Settings) {
             dataStore.edit { preferences ->
                 preferences[THEME_MODE] = settings.themeMode.name
+                preferences[KNOTES_THEME] = settings.knotesTheme.name
                 preferences[APP_ICON] = settings.appIcon.name
                 preferences[BLACK_THEME] = settings.blackTheme
                 preferences[COLOR_SCHEME] = settings.colorScheme.toString()
@@ -122,6 +126,14 @@ class DataStoreRepository
                             ThemeMode.SYSTEM
                         }
 
+                    val knotesThemeName = preferences[KNOTES_THEME] ?: KnotesTheme.MINIMALIST.name
+                    val knotesTheme =
+                        try {
+                            KnotesTheme.valueOf(knotesThemeName)
+                        } catch (e: IllegalArgumentException) {
+                            KnotesTheme.MINIMALIST
+                        }
+
                     val appIconName = preferences[APP_ICON] ?: AppIcon.DEFAULT.name
                     val appIcon =
                         try {
@@ -147,6 +159,7 @@ class DataStoreRepository
 
                     Settings(
                         themeMode = themeMode,
+                        knotesTheme = knotesTheme,
                         appIcon = appIcon,
                         blackTheme = blackTheme,
                         colorScheme = colorScheme,
@@ -194,8 +207,19 @@ class DataStoreRepository
                     migrateLegacyThemeMode(prefs, defaultSettings)
                 }
 
+            val knotesThemeName = prefs[KNOTES_THEME]
+            val knotesTheme =
+                knotesThemeName?.let {
+                    try {
+                        KnotesTheme.valueOf(it)
+                    } catch (e: IllegalArgumentException) {
+                        KnotesTheme.MINIMALIST
+                    }
+                } ?: defaultSettings.knotesTheme
+
             return Settings(
                 themeMode = themeMode,
+                knotesTheme = knotesTheme,
                 blackTheme = prefs[BLACK_THEME] ?: defaultSettings.blackTheme,
                 biometricLock = prefs[BIOMETRIC_LOCK] ?: defaultSettings.biometricLock,
                 secureScreen = prefs[SECURE_SCREEN] ?: defaultSettings.secureScreen,

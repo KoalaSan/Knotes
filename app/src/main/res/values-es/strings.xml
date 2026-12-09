@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Notas abiertas</string>
+    <string name="app_name">Knotes</string>
     <string name="error_file_is_empty">El archivo está vacío</string>
     <string name="error_invalid_json">Formato JSON inválido</string>
     <string name="error_no_notes_found">No hay notas encontradas en el archivo</string>

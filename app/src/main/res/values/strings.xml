@@ -19,7 +19,7 @@
 <resources>
 
     <!-- General / App Identity -->
-    <string name="app_name">Open Notes</string>
+    <string name="app_name">Knotes</string>
     <string name="new_note">New Note</string>
     <string name="ok">OK</string>
     <string name="cancel">Cancel</string>
@@ -162,6 +162,7 @@
     <string name="language_en">English</string>
     <string name="language_es">Spanish</string>
     <string name="language_fr">French</string>
+    <string name="language_pl">Polish</string>
 
     <!-- Widgets -->
     <string name="widget_tap_to_select">Tap to select a note</string>

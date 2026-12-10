@@ -42,6 +42,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Check
+import androidx.compose.material.icons.filled.Description
 import androidx.compose.material.icons.filled.Edit
 import androidx.compose.material.icons.filled.Image
 import androidx.compose.material.icons.filled.Info
@@ -76,6 +77,10 @@ import com.opennotes.notes.presentation.addEditNote.components.FormatToolbar
 import com.opennotes.notes.presentation.addEditNote.components.ReminderDialog
 import com.opennotes.notes.presentation.addEditNote.components.markdown.MarkdownField
 import com.opennotes.notes.presentation.addEditNote.components.markdown.MarkdownFormatter
+import com.opennotes.notes.presentation.util.buildShareIntent
+import com.opennotes.notes.presentation.util.exportNoteToImage
+import com.opennotes.notes.presentation.util.exportNoteToPdf
+import com.opennotes.notes.presentation.util.exportNoteToText
 import com.opennotes.notes.presentation.util.formatToDateTime
 import com.opennotes.settings.presentation.CustomColorDialog
 import com.opennotes.ui.theme.NoteColorPalette
@@ -120,6 +125,25 @@ fun AddEditNoteScreen(
                 }
             },
         )
+
+    val pdfLauncher =
+        rememberLauncherForActivityResult(
+            contract = ActivityResultContracts.CreateDocument("application/pdf"),
+        ) { uri ->
+            uri?.let { exportNoteToPdf(context, titleState.text, contentState.text, it) }
+        }
+    val textLauncher =
+        rememberLauncherForActivityResult(
+            contract = ActivityResultContracts.CreateDocument("text/plain"),
+        ) { uri ->
+            uri?.let { exportNoteToText(context, titleState.text, contentState.text, it) }
+        }
+    val imageLauncher =
+        rememberLauncherForActivityResult(
+            contract = ActivityResultContracts.CreateDocument("image/png"),
+        ) { uri ->
+            uri?.let { exportNoteToImage(context, titleState.text, contentState.text, it) }
+        }
 
     val resolvedColorInt =
         remember(noteColor, viewModel.noteColor.value) {
@@ -361,19 +385,52 @@ fun AddEditNoteScreen(
                                     text = { Text(stringResource(R.string.share_note)) },
                                     onClick = {
                                         showMenu = false
-                                        val sendIntent =
-                                            Intent().apply {
-                                                action = Intent.ACTION_SEND
-                                                putExtra(Intent.EXTRA_TITLE, titleState.text)
-                                                putExtra(Intent.EXTRA_TEXT, "${titleState.text}\n\n${contentState.text}")
-                                                type = "text/plain"
-                                            }
-                                        val shareIntent = Intent.createChooser(sendIntent, "Share note via")
-                                        context.startActivity(shareIntent)
+                                        context.startActivity(
+                                            buildShareIntent(context, titleState.text, contentState.text),
+                                        )
                                     },
                                     leadingIcon = {
                                         Icon(
                                             imageVector = Icons.Default.Share,
+                                            contentDescription = null,
+                                        )
+                                    },
+                                )
+                                DropdownMenuItem(
+                                    text = { Text(stringResource(R.string.export_pdf)) },
+                                    onClick = {
+                                        showMenu = false
+                                        pdfLauncher.launch("Knotes.pdf")
+                                    },
+                                    leadingIcon = {
+                                        Icon(
+                                            imageVector = Icons.Default.Description,
+                                            contentDescription = null,
+                                        )
+                                    },
+                                )
+                                DropdownMenuItem(
+                                    text = { Text(stringResource(R.string.export_text)) },
+                                    onClick = {
+                                        showMenu = false
+                                        textLauncher.launch("Knotes.txt")
+                                    },
+                                    leadingIcon = {
+                                        Icon(
+                                            imageVector = Icons.Default.TextFields,
+                                            contentDescription = null,
+                                        )
+                                    },
+                                )
+                                DropdownMenuItem(
+                                    text = { Text(stringResource(R.string.export_image)) },
+                                    onClick = {
+                                        showMenu = false
+                                        imageLauncher.launch("Knotes.png")
+                                    },
+                                    leadingIcon = {
+                                        Icon(
+                                            imageVector = Icons.Default.Image,
                                             contentDescription = null,
                                         )
                                     },

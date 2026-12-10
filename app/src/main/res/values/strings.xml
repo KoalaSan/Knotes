@@ -216,4 +216,9 @@
     <string name="navigate_desc">Navigate</string>
     <string name="github_content_desc">GitHub</string>
 
+    <!-- Note export -->
+    <string name="export_pdf">Export PDF</string>
+    <string name="export_text">Export text</string>
+    <string name="export_image">Export image</string>
+
 </resources>

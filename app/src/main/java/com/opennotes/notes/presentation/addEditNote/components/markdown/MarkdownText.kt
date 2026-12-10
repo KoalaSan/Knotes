@@ -32,6 +32,8 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyRow
+import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.ClickableText
 import androidx.compose.foundation.text.selection.SelectionContainer
@@ -611,6 +613,42 @@ fun RenderMarkdownElement(
             // Fallback for any other types
             Text(text = element.toString())
         }
+    }
+}
+
+@Composable
+fun AttachmentStrip(content: String) {
+    val context = LocalContext.current
+    val imageUris = remember(content) {
+        Regex("^!\\(([^)]+)\\)").findAll(content)
+            .map { it.groupValues[1] }
+            .distinct()
+            .toList()
+    }
+    var zoomFile by remember { mutableStateOf<File?>(null) }
+    if (imageUris.isEmpty()) return
+
+    LazyRow(
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(vertical = 8.dp),
+    ) {
+        items(imageUris) { relativePath ->
+            val file = File(context.filesDir, relativePath)
+            AsyncImage(
+                model = file,
+                contentDescription = "Attachment",
+                modifier =
+                    Modifier
+                        .size(72.dp)
+                        .clip(RoundedCornerShape(8.dp))
+                        .clickable { zoomFile = file },
+            )
+        }
+    }
+    zoomFile?.let { file ->
+        ImageZoomDialog(file = file, onDismiss = { zoomFile = null })
     }
 }
 

@@ -105,6 +105,7 @@ fun MarkdownField(
                 modifier = Modifier.fillMaxWidth(),
             )
             Spacer(modifier = Modifier.height(16.dp))
+            AttachmentStrip(content = contentTextFieldValue.text)
             Box(
                 modifier =
                     Modifier

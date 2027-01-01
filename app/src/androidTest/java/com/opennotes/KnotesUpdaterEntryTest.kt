@@ -36,10 +36,9 @@ class KnotesUpdaterEntryTest {
         compose.onNode(hasScrollAction()).performScrollToNode(hasText(title))
         compose.onNodeWithText(title).performClick()
 
-        // Real GitHub networking in the app, no injected endpoint/token or fake result.
-        // Old release has no update.json; the safe result is "No updates". Network denial
-        // is also a valid UI error path; neither is evidence of a completed installation.
-        val expected = listOf("No updates", "Sin actualizaciones", "Update check failed", "No se pudo comprobar")
+        // Debug installs are intentionally isolated and must never consume the stable GitHub APK.
+        // This exercises the real settings row and developer-version guard without network.
+        val expected = listOf("Development build", "Versión de pruebas")
         val end = SystemClock.elapsedRealtime() + 120_000L
         while (SystemClock.elapsedRealtime() < end) {
             for (text in expected) {

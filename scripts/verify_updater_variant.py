@@ -20,10 +20,11 @@ def inspect(apk, package, github, debug):
         assert "android.permission.INTERNET" in perms
     xml = run(aapt, "dump", "xmltree", apk, "--file", "AndroidManifest.xml")
     assert (f"{package}.suiteupdates" in xml) == github
+    assert any('android:scheme' in line and f'="{package}"' in line for line in xml.splitlines()), "Expected package-scoped deep link"
     print(f"{package}: version 20, debug={debug}, GitHub provider and permissions={github}")
-inspect(find("fdroid", "debug"), "com.opennotes", True, True)
-inspect(find("playStore", "debug"), "com.opennotes.play", False, True)
+inspect(find("fdroid", "debug"), "es.koalasan.knotes.debug", False, True)
+inspect(find("playStore", "debug"), "com.opennotes.play.debug", False, True)
 apk = find("fdroid", "release")
-inspect(apk, "com.opennotes", True, False)
+inspect(apk, "es.koalasan.knotes", True, False)
 assert subprocess.run([apksigner, "verify", apk], capture_output=True).returncode != 0, "Expected unsigned production APK"
 print("Unsigned production build validated")

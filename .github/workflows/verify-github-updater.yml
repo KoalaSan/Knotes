@@ -32,6 +32,21 @@ jobs:
       - name: Inspect merged APKs and unsigned release
         run: |
           python3 scripts/verify_updater_variant.py "$ANDROID_HOME/build-tools/36.0.0/aapt2" "$ANDROID_HOME/build-tools/36.0.0/apksigner"
+      - name: Prepare unsigned production review artifact
+        run: |
+          set -euo pipefail
+          mkdir -p production-review
+          mapfile -t apks < <(find app/build/outputs/apk/fdroid/release -maxdepth 1 -name '*.apk' -type f)
+          [[ "${#apks[@]}" -eq 1 ]]
+          cp "${apks[0]}" production-review/Knotes-0.1.4-UNSIGNED.apk
+          (cd production-review && sha256sum Knotes-0.1.4-UNSIGNED.apk > SHA256SUMS)
+      - name: Save unsigned production review (not installable or published)
+        uses: actions/upload-artifact@v4
+        with:
+          name: Knotes-unsigned-production-review
+          path: production-review/
+          if-no-files-found: error
+          retention-days: 7
       - name: Save test reports
         if: always()
         uses: actions/upload-artifact@v4
@@ -54,29 +69,23 @@ jobs:
           distribution: temurin
           java-version: '17'
       - uses: gradle/actions/setup-gradle@v4
-      - name: Install SDK and start clean emulator
-        run: |
-          set -euo pipefail
-          sudo chmod a+rw /dev/kvm
-          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install 'platforms;android-36' 'build-tools;36.0.0' 'emulator' 'platform-tools' 'system-images;android-35;google_apis;x86_64'
-          export PATH="$ANDROID_HOME/platform-tools:$PATH"
-          echo "$ANDROID_HOME/platform-tools" >> "$GITHUB_PATH"
-          echo no | "$ANDROID_HOME/cmdline-tools/latest/bin/avdmanager" create avd --name knotes-review --package 'system-images;android-35;google_apis;x86_64' --force
-          nohup "$ANDROID_HOME/emulator/emulator" -avd knotes-review -no-window -no-audio -no-snapshot -gpu swiftshader_indirect -no-boot-anim > "$RUNNER_TEMP/knotes-emulator.log" 2>&1 &
-          timeout 300 adb wait-for-device
-          timeout 300 bash -c 'until [[ "$(adb shell getprop sys.boot_completed | tr -d "\r")" == 1 ]]; do sleep 5; done'
-          adb shell input keyevent 82
-          adb shell settings put global window_animation_scale 0
-          adb shell settings put global transition_animation_scale 0
-          adb shell settings put global animator_duration_scale 0
-      - name: Test actual settings updater action in Knotes
+      - name: Prepare Android SDK and KVM
         run: |
           set -euo pipefail
           rm -f local.properties
-          bash ./gradlew --no-daemon :app:connectedFdroidDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=com.opennotes.KnotesUpdaterEntryTest
-      - name: Shut down emulator
-        if: always()
-        run: '"$ANDROID_HOME/platform-tools/adb" emu kill || true'
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install 'platforms;android-36' 'build-tools;36.0.0'
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Test actual settings updater action in Knotes
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 35
+          target: google_apis
+          arch: x86_64
+          disable-animations: true
+          emulator-boot-timeout: 360
+          script: bash ./gradlew --no-daemon :app:connectedFdroidDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=com.opennotes.KnotesUpdaterEntryTest
       - name: Save entry-point test report
         if: always()
         uses: actions/upload-artifact@v4

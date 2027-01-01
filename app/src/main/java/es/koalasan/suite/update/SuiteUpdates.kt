@@ -21,7 +21,7 @@ import java.util.concurrent.ConcurrentHashMap
 /** Public GitHub Releases only. No account, telemetry or access to personal content. */
 object SuiteUpdates {
     private const val REPO = "KoalaSan/Knotes"
-    private const val PACKAGE = "com.opennotes"
+    private const val PACKAGE = "es.koalasan.knotes"
     private const val APK_LIMIT = 256L * 1024L * 1024L
     private val busy = java.util.Collections.newSetFromMap(ConcurrentHashMap<String, Boolean>())
     private val safeTag = Regex("v[0-9]+(?:\\.[0-9]+){1,3}")
@@ -35,7 +35,12 @@ object SuiteUpdates {
 
     /** Deliberately manual-only: an offline notes app must never contact GitHub on startup. */
     @JvmStatic fun checkNow(a: Activity, canInstall: () -> Boolean) {
-        if (a.packageName != PACKAGE || !canInstall()) return
+        if (!canInstall()) return
+        if (a.packageName != PACKAGE) {
+            message(a, txt("Versión de pruebas", "Development build"),
+                txt("Las actualizaciones estables solo se instalan en Knotes GitHub.", "Stable updates can only be installed in Knotes GitHub."))
+            return
+        }
         if (!busy.add(a.packageName)) return
         Thread({
             try {

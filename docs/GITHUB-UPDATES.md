@@ -1,9 +1,9 @@
 # Actualizaciones y migración de Knotes
 
 Knotes permanece como aplicación heredada para migrar notas a Notelva. El
-canal GitHub existente conserva el paquete `com.opennotes`, versión 0.1.4
+nuevo canal GitHub usa el paquete independiente `es.koalasan.knotes`, versión 0.1.4
 (código 20), variante `fdroid`; la de Play Store es un paquete distinto
-(`com.opennotes.play`) y no incorpora el instalador externo.
+(`com.opennotes.play`) y no incorpora el instalador externo. Las compilaciones debug añaden `.debug`; no consumen actualizaciones estables. El Knotes anterior (`com.opennotes`) permanece instalado y sus datos no se tocan.
 
 En **Ajustes → Buscar actualizaciones**, únicamente a petición del usuario,
 Knotes consulta la última publicación estable de `KoalaSan/Knotes`. No
@@ -14,7 +14,7 @@ Una futura publicación debe contener un APK de producción firmado con una
 identidad estable y un archivo `update.json`:
 ```json
 {
-  "packageName": "com.opennotes",
+  "packageName": "es.koalasan.knotes",
   "versionCode": 20,
   "versionName": "0.1.4",
   "apkName": "Knotes-0.1.4.apk",
@@ -35,6 +35,10 @@ Android Debug SHA-256
 Se verificaron los APK reales con apksigner. No debe promoverse ese
 certificado de desarrollo a firma estable. Android no permite sustituir
 una instalación firmada con otra clave conservando sus datos privados.
+
+Instalar Knotes GitHub junto al anterior, sin desinstalarlo, sin borrar datos
+ni intentar sustituir la clave anterior. La nueva app tendrá almacenamiento
+separado; el ZIP se usa únicamente si se elige transferir los datos.
 
 Antes de cualquier migración: abrir en la versión anterior **Ajustes →
 Copia de seguridad y restauración → Exportar notas** y guardar el ZIP
@@ -63,3 +67,16 @@ Importar el JSON en Notelva eligiendo **combinar**, no reemplazar, y
 verificar los resultados. El formato se comprobó contra el código de
 Notelva y una prueba sintética sin datos personales; no se ha probado
 aún la restauración real en el dispositivo del usuario.
+
+## Comprobar la copia antes de importar
+
+```bash
+python3 scripts/validate_knotes_backup.py knotes-backup.zip
+```
+
+El validador local no modifica, extrae ni sube el archivo. Comprueba el
+ZIP, las rutas, límites de tamaño, CRC y estructura de las notas, e
+informa solo del SHA-256 y cantidades. Una copia válida no garantiza
+que todas las funciones o recordatorios se restauren. Mantener el
+Knotes anterior instalado y verificar los datos uno a uno antes de
+tomar otras decisiones.

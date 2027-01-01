@@ -18,7 +18,7 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.opennotes"
+        applicationId = "es.koalasan.knotes"
         minSdk = 26
         targetSdk = 36
         versionCode = 20
@@ -36,6 +36,9 @@ android {
     }
 
     buildTypes {
+        debug {
+            applicationIdSuffix = ".debug"
+        }
         release {
             isMinifyEnabled = true
             isShrinkResources = true
@@ -53,7 +56,7 @@ android {
         }
         create("playStore") {
             dimension = "distribution"
-            applicationIdSuffix = ".play"
+            applicationId = "com.opennotes.play"
         }
     }
 

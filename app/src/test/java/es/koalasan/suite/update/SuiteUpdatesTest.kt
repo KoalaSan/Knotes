@@ -27,17 +27,19 @@ class SuiteUpdatesTest {
     @Test
     fun packageVersionAndExactSignerSetAreRequired() {
         val signer = setOf("release-cert")
-        fun valid(pkg: String = "com.opennotes", version: Long = 21, signers: Set<String> = signer, expected: Long = 21) =
-            SuiteUpdates.matchesIdentity("com.opennotes", 20, signer, pkg, version, signers, expected)
+        fun valid(pkg: String = "es.koalasan.knotes", version: Long = 21, signers: Set<String> = signer, expected: Long = 21) =
+            SuiteUpdates.matchesIdentity("es.koalasan.knotes", 20, signer, pkg, version, signers, expected)
 
         assertTrue(valid())
         assertFalse(valid(pkg = "com.opennotes.play"))
+        assertFalse(valid(pkg = "com.opennotes"))
+        assertFalse(valid(pkg = "es.koalasan.knotes.debug"))
         assertFalse(valid(version = 20, expected = 20))
         assertFalse(valid(version = 19, expected = 19))
         assertFalse(valid(version = 22))
         assertFalse(valid(signers = emptySet()))
         assertFalse(valid(signers = setOf("debug-cert")))
         assertFalse(valid(signers = signer + "another-cert"))
-        assertFalse(SuiteUpdates.matchesIdentity("com.opennotes", 20, emptySet(), "com.opennotes", 21, emptySet(), 21))
+        assertFalse(SuiteUpdates.matchesIdentity("es.koalasan.knotes", 20, emptySet(), "es.koalasan.knotes", 21, emptySet(), 21))
     }
 }

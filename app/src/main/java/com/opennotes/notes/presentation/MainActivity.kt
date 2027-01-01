@@ -18,6 +18,7 @@
 
 package com.opennotes.notes.presentation
 
+import com.opennotes.BuildConfig
 import android.os.Bundle
 import android.view.WindowManager
 import androidx.activity.compose.setContent
@@ -196,7 +197,7 @@ class MainActivity : AppCompatActivity() {
                                     ),
                                 deepLinks =
                                     listOf(
-                                        navDeepLink { uriPattern = "opennotes://note/{noteId}?noteColor={noteColor}" },
+                                        navDeepLink { uriPattern = "${BuildConfig.APPLICATION_ID}://note/{noteId}?noteColor={noteColor}" },
                                     ),
                             ) { backStackEntry ->
                                 val color =

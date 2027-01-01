@@ -18,6 +18,7 @@
 
 package com.opennotes.widget
 
+import com.opennotes.BuildConfig
 import android.content.Context
 import android.content.Intent
 import androidx.compose.ui.unit.dp
@@ -52,7 +53,7 @@ class AddNoteWidget : GlanceAppWidget() {
                 val intent =
                     Intent(
                         Intent.ACTION_VIEW,
-                        "opennotes://note/-1".toUri(),
+                        "${BuildConfig.APPLICATION_ID}://note/-1".toUri(),
                         context,
                         MainActivity::class.java,
                     ).apply {

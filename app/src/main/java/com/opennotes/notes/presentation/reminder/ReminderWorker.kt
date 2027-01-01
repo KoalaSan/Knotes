@@ -18,6 +18,7 @@
 
 package com.opennotes.notes.presentation.reminder
 
+import com.opennotes.BuildConfig
 import android.Manifest
 import android.app.NotificationChannel
 import android.app.NotificationManager
@@ -141,7 +142,7 @@ class ReminderWorker
             }
 
             val intent =
-                Intent(Intent.ACTION_VIEW, Uri.parse("opennotes://note/$noteId?noteColor=-1")).apply {
+                Intent(Intent.ACTION_VIEW, Uri.parse("${BuildConfig.APPLICATION_ID}://note/$noteId?noteColor=-1")).apply {
                     `package` = applicationContext.packageName
                     flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK
                 }

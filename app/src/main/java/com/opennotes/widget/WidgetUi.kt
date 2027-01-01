@@ -18,6 +18,7 @@
 
 package com.opennotes.widget
 
+import com.opennotes.BuildConfig
 import android.content.Intent
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
@@ -94,9 +95,10 @@ fun SelectedNote(
                     actionStartActivity(
                         Intent(
                             Intent.ACTION_VIEW,
-                            "opennotes://note/${note.id}?noteColor=${note.color}".toUri(),
+                            "${BuildConfig.APPLICATION_ID}://note/${note.id}?noteColor=${note.color}".toUri(),
                         ).apply {
                             flags = Intent.FLAG_ACTIVITY_NEW_TASK
+                            setPackage(BuildConfig.APPLICATION_ID)
                         },
                     ),
                 ),

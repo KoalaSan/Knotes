@@ -44,3 +44,22 @@ no garantiza restaurar recordatorios, fijados u otros metadatos. No
 desinstalar Knotes ni borrar datos hasta comprobar la importación en
 Notelva y verificar contenido e imágenes. No se ha certificado aún que
 Notelva importe el ZIP completo de Knotes. No enviar el ZIP a GitHub.
+
+## Migración parcial, local y reversible a Notelva
+
+Notelva no restaura el ZIP directamente: su código actual exige un JSON con
+`format: "hikki-backup"` y `version: 1`. Se incluye el conversor local
+`scripts/convert_knotes_to_notelva.py`, sin dependencias externas:
+
+```bash
+python3 scripts/convert_knotes_to_notelva.py knotes-backup.zip notelva-import.json
+```
+
+Conserva títulos, contenido (incluido Markdown), fechas y fijados. No
+modifica ni extrae el ZIP. Informa cuántas imágenes, colores y
+recordatorios quedarán únicamente en el original; no se transfieren a
+Notelva y los enlaces Markdown a imágenes locales pueden no visualizarse.
+Importar el JSON en Notelva eligiendo **combinar**, no reemplazar, y
+verificar los resultados. El formato se comprobó contra el código de
+Notelva y una prueba sintética sin datos personales; no se ha probado
+aún la restauración real en el dispositivo del usuario.

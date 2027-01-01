@@ -221,4 +221,6 @@
     <string name="export_text">Export text</string>
     <string name="export_image">Export image</string>
 
+    <string name="settings_github_update_title">Check for updates</string>
+    <string name="settings_github_update_subtitle">Only checks GitHub when you tap. Notes stay on this device.</string>
 </resources>

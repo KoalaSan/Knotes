@@ -32,6 +32,7 @@ import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.Language
 import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.Palette
+import androidx.compose.material.icons.filled.SystemUpdate
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
@@ -45,6 +46,9 @@ import androidx.core.content.ContextCompat
 import androidx.fragment.app.FragmentActivity
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.navigation.NavController
+import androidx.lifecycle.Lifecycle
+import com.opennotes.BuildConfig
+import es.koalasan.suite.update.SuiteUpdates
 import com.opennotes.R
 import com.opennotes.notes.presentation.util.Screen
 import kotlinx.coroutines.flow.collectLatest
@@ -260,6 +264,25 @@ fun SettingsScreen(
                     isFirst = true,
                     isLast = true,
                 )
+            }
+
+            if (BuildConfig.FLAVOR == "fdroid" && activity != null) {
+                item {
+                    SettingItem(
+                        title = stringResource(R.string.settings_github_update_title),
+                        subtitle = stringResource(R.string.settings_github_update_subtitle),
+                        icon = Icons.Default.SystemUpdate,
+                        onClick = {
+                            SuiteUpdates.checkNow(activity) {
+                                viewModel.isLoaded.value &&
+                                    (!viewModel.settings.value.biometricLock || viewModel.isAppUnlocked.value) &&
+                                    activity.lifecycle.currentState.isAtLeast(Lifecycle.State.RESUMED)
+                            }
+                        },
+                        isFirst = true,
+                        isLast = true,
+                    )
+                }
             }
 
             item {

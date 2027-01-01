@@ -1,0 +1,85 @@
+name: Verify Knotes GitHub updater (no publication)
+
+on:
+  push:
+    branches: [github-updater-review]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    if: github.repository == 'KoalaSan/Knotes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Install Android SDK
+        run: '"$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "platforms;android-36" "build-tools;36.0.0"'
+      - name: Test updater policy and build both distribution variants
+        run: |
+          set -euo pipefail
+          rm -f local.properties
+          bash ./gradlew --no-daemon :app:testFdroidDebugUnitTest :app:assembleFdroidDebug :app:assembleFdroidRelease :app:assemblePlayStoreDebug :app:assembleFdroidDebugAndroidTest
+      - name: Inspect merged APKs and unsigned release
+        run: |
+          python3 scripts/verify_updater_variant.py "$ANDROID_HOME/build-tools/36.0.0/aapt2" "$ANDROID_HOME/build-tools/36.0.0/apksigner"
+      - name: Save test reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: Knotes-updater-build-report
+          path: app/build/test-results/testFdroidDebugUnitTest/
+          if-no-files-found: warn
+          retention-days: 7
+
+  entry-point:
+    if: github.repository == 'KoalaSan/Knotes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Install SDK and start clean emulator
+        run: |
+          set -euo pipefail
+          sudo chmod a+rw /dev/kvm
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install 'platforms;android-36' 'build-tools;36.0.0' 'emulator' 'platform-tools' 'system-images;android-35;google_apis;x86_64'
+          echo no | "$ANDROID_HOME/cmdline-tools/latest/bin/avdmanager" create avd --name knotes-review --package 'system-images;android-35;google_apis;x86_64' --force
+          nohup "$ANDROID_HOME/emulator/emulator" -avd knotes-review -no-window -no-audio -no-snapshot -gpu swiftshader_indirect -no-boot-anim > "$RUNNER_TEMP/knotes-emulator.log" 2>&1 &
+          timeout 300 adb wait-for-device
+          timeout 300 bash -c 'until [[ "$(adb shell getprop sys.boot_completed | tr -d "\r")" == 1 ]]; do sleep 5; done'
+          adb shell input keyevent 82
+          adb shell settings put global window_animation_scale 0
+          adb shell settings put global transition_animation_scale 0
+          adb shell settings put global animator_duration_scale 0
+      - name: Test actual settings updater action in Knotes
+        run: |
+          set -euo pipefail
+          rm -f local.properties
+          bash ./gradlew --no-daemon :app:connectedFdroidDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=com.opennotes.KnotesUpdaterEntryTest
+      - name: Shut down emulator
+        if: always()
+        run: adb emu kill || true
+      - name: Save entry-point test report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: Knotes-updater-entry-report
+          path: app/build/outputs/androidTest-results/connected/
+          if-no-files-found: warn
+          retention-days: 7
